@@ -1,0 +1,2400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+
+<title>About Us | Super Star Football Academy</title>
+
+<meta name="description" content="Discover the story, vision, mission and player development philosophy of Super Star Football Academy, established in 2024 in Minna, Niger State, Nigeria.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --navy:#071426;
+    --navy-deep:#040d19;
+    --navy-soft:#10243d;
+    --gold:#c8a45d;
+    --gold-light:#e2c78e;
+    --white:#ffffff;
+    --light:#f6f8fa;
+    --light-blue:#edf2f7;
+    --text:#182536;
+    --muted:#718096;
+    --border:#e5eaf0;
+    --radius:18px;
+    --shadow:0 15px 45px rgba(7,20,38,.09);
+    --max:1180px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:100px;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    color:var(--text);
+    background:var(--white);
+    line-height:1.7;
+    overflow-x:hidden;
+}
+
+body.menu-open{
+    overflow:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    font:inherit;
+}
+
+img{
+    display:block;
+    max-width:100%;
+}
+
+.container{
+    width:min(var(--max), calc(100% - 40px));
+    margin:auto;
+}
+
+.section{
+    padding:105px 0;
+}
+
+.section-label{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    color:var(--gold);
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:2.2px;
+    text-transform:uppercase;
+    margin-bottom:17px;
+}
+
+.section-label::before{
+    content:"";
+    width:28px;
+    height:2px;
+    background:var(--gold);
+}
+
+.section-title{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(32px,4vw,48px);
+    line-height:1.13;
+    letter-spacing:-1.8px;
+    color:var(--navy);
+    font-weight:700;
+}
+
+.section-description{
+    color:var(--muted);
+    max-width:650px;
+    font-size:15px;
+    margin-top:18px;
+    line-height:1.9;
+}
+
+.gold-text{
+    color:var(--gold);
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:14px 22px;
+    border-radius:7px;
+    font-size:13px;
+    font-weight:800;
+    transition:.3s ease;
+    border:1px solid transparent;
+}
+
+.btn-primary{
+    background:var(--gold);
+    color:var(--navy-deep);
+}
+
+.btn-primary:hover{
+    background:var(--gold-light);
+    transform:translateY(-3px);
+}
+
+.btn-outline{
+    border-color:rgba(255,255,255,.45);
+    color:white;
+}
+
+.btn-outline:hover{
+    background:white;
+    color:var(--navy);
+}
+
+.btn-dark{
+    background:var(--navy);
+    color:white;
+}
+
+.btn-dark:hover{
+    background:var(--navy-soft);
+    transform:translateY(-3px);
+}
+
+/* ANNOUNCEMENT BAR */
+
+.announcement{
+    background:var(--navy-deep);
+    color:rgba(255,255,255,.8);
+    text-align:center;
+    padding:8px 15px;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.2px;
+    text-transform:uppercase;
+}
+
+.announcement span{
+    color:var(--gold-light);
+}
+
+/* HEADER */
+
+.header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(255,255,255,.97);
+    backdrop-filter:blur(16px);
+    border-bottom:1px solid rgba(7,20,38,.07);
+}
+
+.navbar{
+    height:82px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:25px;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    min-width:0;
+}
+
+.brand img{
+    width:48px;
+    height:53px;
+    object-fit:contain;
+}
+
+.brand-text{
+    line-height:1.2;
+}
+
+.brand-name{
+    display:block;
+    font-family:'Space Grotesk',sans-serif;
+    color:var(--navy);
+    font-size:14px;
+    font-weight:800;
+    letter-spacing:-.4px;
+}
+
+.brand-sub{
+    display:block;
+    color:var(--muted);
+    font-size:9px;
+    font-weight:700;
+    letter-spacing:1.5px;
+    margin-top:5px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:27px;
+}
+
+.nav-links a{
+    font-size:12px;
+    font-weight:700;
+    color:#526174;
+    transition:.2s;
+    position:relative;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+    color:var(--navy);
+}
+
+.nav-links a.active::after{
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:-11px;
+    height:2px;
+    background:var(--gold);
+}
+
+.nav-cta{
+    padding:11px 17px;
+    background:var(--navy);
+    color:white!important;
+    border-radius:5px;
+}
+
+.nav-cta:hover{
+    background:var(--navy-soft);
+}
+
+.menu-toggle{
+    display:none;
+    width:43px;
+    height:43px;
+    border:1px solid var(--border);
+    background:white;
+    border-radius:7px;
+    cursor:pointer;
+    color:var(--navy);
+    font-size:23px;
+}
+
+/* HERO */
+
+.about-hero{
+    min-height:570px;
+    display:flex;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+    background:var(--navy-deep);
+    color:white;
+}
+
+.hero-background{
+    position:absolute;
+    inset:0;
+    background:
+        linear-gradient(90deg,rgba(4,13,25,.96) 0%,rgba(4,13,25,.82) 43%,rgba(4,13,25,.3) 100%),
+        linear-gradient(0deg,rgba(4,13,25,.4),transparent),
+        url("team.jpg") center 38%/cover no-repeat;
+    transform:scale(1.02);
+}
+
+.about-hero .container{
+    position:relative;
+    z-index:2;
+    padding-top:80px;
+    padding-bottom:90px;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero-kicker{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:var(--gold-light);
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    margin-bottom:23px;
+}
+
+.hero-kicker::before{
+    content:"";
+    width:35px;
+    height:2px;
+    background:var(--gold);
+}
+
+.hero-title{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(46px,7vw,78px);
+    line-height:1.02;
+    letter-spacing:-3.5px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.hero-title span{
+    color:var(--gold-light);
+}
+
+.hero-description{
+    max-width:570px;
+    color:rgba(255,255,255,.76);
+    font-size:15px;
+    line-height:1.9;
+    margin-bottom:32px;
+}
+
+.hero-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:13px;
+}
+
+.hero-bottom{
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:100%;
+    height:5px;
+    background:linear-gradient(90deg,var(--gold),transparent 80%);
+}
+
+/* QUICK FACTS */
+
+.quick-facts{
+    background:white;
+    border-bottom:1px solid var(--border);
+}
+
+.facts-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+}
+
+.fact{
+    padding:28px 25px;
+    display:flex;
+    align-items:center;
+    gap:16px;
+    border-right:1px solid var(--border);
+}
+
+.fact:first-child{
+    border-left:1px solid var(--border);
+}
+
+.fact-icon{
+    width:43px;
+    height:43px;
+    display:grid;
+    place-items:center;
+    background:#f5f0e5;
+    color:#9a7838;
+    border-radius:50%;
+    font-size:18px;
+    flex-shrink:0;
+}
+
+.fact strong{
+    display:block;
+    color:var(--navy);
+    font-family:'Space Grotesk',sans-serif;
+    font-size:17px;
+    line-height:1.3;
+}
+
+.fact span{
+    display:block;
+    font-size:10px;
+    color:var(--muted);
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    margin-top:4px;
+}
+
+/* OUR STORY */
+
+.story-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:75px;
+}
+
+.story-visual{
+    position:relative;
+    padding:0 25px 25px 0;
+}
+
+.story-image{
+    width:100%;
+    height:480px;
+    object-fit:cover;
+    object-position:center;
+    border-radius:4px;
+    background:var(--light-blue);
+}
+
+.story-image-frame{
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:65%;
+    height:70%;
+    border:2px solid var(--gold);
+    z-index:-1;
+}
+
+.story-year{
+    position:absolute;
+    left:-17px;
+    bottom:55px;
+    background:var(--navy);
+    color:white;
+    padding:17px 23px;
+    box-shadow:var(--shadow);
+}
+
+.story-year strong{
+    display:block;
+    font-family:'Space Grotesk',sans-serif;
+    font-size:30px;
+    line-height:1;
+    color:var(--gold-light);
+}
+
+.story-year span{
+    font-size:9px;
+    font-weight:800;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+}
+
+.story-copy p{
+    color:var(--muted);
+    font-size:14px;
+    line-height:2;
+    margin-top:19px;
+}
+
+.story-highlight{
+    border-left:3px solid var(--gold);
+    padding:15px 20px;
+    margin-top:27px;
+    background:var(--light);
+    color:var(--navy);
+    font-size:14px;
+    font-weight:600;
+    line-height:1.8;
+}
+
+/* VISION MISSION */
+
+.vision-section{
+    background:var(--navy);
+    color:white;
+    position:relative;
+    overflow:hidden;
+}
+
+.vision-section::before{
+    content:"";
+    position:absolute;
+    width:450px;
+    height:450px;
+    border:1px solid rgba(255,255,255,.06);
+    border-radius:50%;
+    right:-180px;
+    top:-200px;
+}
+
+.vision-heading{
+    max-width:700px;
+    margin-bottom:48px;
+}
+
+.vision-heading .section-title{
+    color:white;
+}
+
+.vision-heading .section-description{
+    color:rgba(255,255,255,.6);
+}
+
+.vision-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:22px;
+    position:relative;
+}
+
+.vision-card{
+    padding:38px;
+    border:1px solid rgba(255,255,255,.12);
+    background:rgba(255,255,255,.045);
+    border-radius:8px;
+    transition:.3s;
+}
+
+.vision-card:hover{
+    transform:translateY(-5px);
+    border-color:rgba(200,164,93,.6);
+}
+
+.vision-number{
+    color:var(--gold);
+    font-family:'Space Grotesk',sans-serif;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:2px;
+    margin-bottom:28px;
+}
+
+.vision-card h3{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:27px;
+    margin-bottom:14px;
+}
+
+.vision-card p{
+    color:rgba(255,255,255,.64);
+    font-size:14px;
+    line-height:1.9;
+}
+
+/* DEVELOPMENT PHILOSOPHY */
+
+.philosophy-heading{
+    max-width:720px;
+    margin-bottom:48px;
+}
+
+.philosophy-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:17px;
+}
+
+.philosophy-card{
+    padding:27px 22px;
+    background:var(--light);
+    border:1px solid transparent;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.philosophy-card:hover{
+    background:white;
+    border-color:var(--border);
+    box-shadow:var(--shadow);
+    transform:translateY(-5px);
+}
+
+.philosophy-icon{
+    width:48px;
+    height:48px;
+    display:grid;
+    place-items:center;
+    border-radius:8px;
+    background:var(--navy);
+    color:var(--gold-light);
+    font-size:20px;
+    margin-bottom:24px;
+}
+
+.philosophy-card h3{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:17px;
+    color:var(--navy);
+    line-height:1.35;
+    margin-bottom:12px;
+}
+
+.philosophy-card p{
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.9;
+}
+
+/* EDUCATION */
+
+.education-section{
+    background:var(--light);
+}
+
+.education-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:65px;
+    align-items:center;
+}
+
+.education-copy p{
+    color:var(--muted);
+    font-size:14px;
+    line-height:2;
+    margin-top:20px;
+}
+
+.education-points{
+    margin-top:27px;
+    display:grid;
+    gap:14px;
+}
+
+.education-point{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    color:var(--navy);
+    font-size:13px;
+    font-weight:700;
+}
+
+.check{
+    width:22px;
+    height:22px;
+    display:grid;
+    place-items:center;
+    background:#e9dfc8;
+    color:#80632d;
+    border-radius:50%;
+    font-size:12px;
+    flex-shrink:0;
+}
+
+.education-visual{
+    position:relative;
+    min-height:370px;
+    background:var(--navy);
+    overflow:hidden;
+    border-radius:5px;
+}
+
+.education-visual img{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.education-overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(0deg,rgba(4,13,25,.92),rgba(4,13,25,.05) 80%);
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    padding:30px;
+}
+
+.education-overlay span{
+    color:var(--gold-light);
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:2px;
+    margin-bottom:10px;
+}
+
+.education-overlay h3{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:27px;
+    color:white;
+    line-height:1.25;
+    max-width:360px;
+}
+
+/* PATHWAYS */
+
+.pathways-grid{
+    display:grid;
+    grid-template-columns:.85fr 1.15fr;
+    gap:70px;
+    align-items:center;
+}
+
+.pathways-copy p{
+    color:var(--muted);
+    font-size:14px;
+    line-height:2;
+    margin-top:19px;
+}
+
+.pathway-list{
+    display:grid;
+    gap:15px;
+}
+
+.pathway-item{
+    display:flex;
+    align-items:flex-start;
+    gap:17px;
+    padding:20px;
+    border:1px solid var(--border);
+    border-radius:7px;
+    transition:.3s;
+}
+
+.pathway-item:hover{
+    border-color:var(--gold);
+    transform:translateX(5px);
+}
+
+.pathway-icon{
+    width:42px;
+    height:42px;
+    display:grid;
+    place-items:center;
+    flex-shrink:0;
+    background:var(--navy);
+    color:var(--gold-light);
+    border-radius:6px;
+    font-size:17px;
+}
+
+.pathway-item h3{
+    color:var(--navy);
+    font-family:'Space Grotesk',sans-serif;
+    font-size:16px;
+    margin-bottom:5px;
+}
+
+.pathway-item p{
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.8;
+}
+
+/* FCV REPRESENTATION */
+
+.representation-section{
+    background:var(--light);
+    overflow:hidden;
+}
+
+.representation-grid{
+    display:grid;
+    grid-template-columns:.9fr 1.1fr;
+    gap:65px;
+    align-items:center;
+}
+
+.certificate-frame{
+    position:relative;
+    background:white;
+    padding:15px;
+    border:1px solid var(--border);
+    box-shadow:var(--shadow);
+    border-radius:5px;
+}
+
+.certificate-frame img{
+    width:100%;
+    height:auto;
+    display:block;
+    object-fit:contain;
+    background:white;
+}
+
+.certificate-status{
+    position:absolute;
+    top:27px;
+    left:27px;
+    background:#7b2525;
+    color:white;
+    padding:9px 13px;
+    border-radius:3px;
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    box-shadow:0 5px 18px rgba(0,0,0,.18);
+}
+
+.certificate-caption{
+    text-align:center;
+    color:var(--muted);
+    font-size:10px;
+    margin-top:12px;
+}
+
+.representation-copy h2{
+    font-family:'Space Grotesk',sans-serif;
+    color:var(--navy);
+    font-size:clamp(32px,4vw,45px);
+    line-height:1.12;
+    letter-spacing:-1.5px;
+}
+
+.representation-copy > p{
+    color:var(--muted);
+    font-size:14px;
+    line-height:2;
+    margin-top:19px;
+}
+
+.representation-details{
+    display:grid;
+    gap:12px;
+    margin-top:25px;
+}
+
+.representation-detail{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:20px;
+    padding:14px 16px;
+    background:white;
+    border:1px solid var(--border);
+    border-radius:5px;
+    font-size:12px;
+}
+
+.representation-detail span{
+    color:var(--muted);
+}
+
+.representation-detail strong{
+    color:var(--navy);
+    text-align:right;
+}
+
+.expired-notice{
+    margin-top:23px;
+    padding:17px 19px;
+    border-left:3px solid #a33b3b;
+    background:#fff1f1;
+    color:#713333;
+    font-size:12px;
+    line-height:1.9;
+}
+
+.expired-notice strong{
+    display:block;
+    margin-bottom:5px;
+    color:#8b2929;
+    font-size:12px;
+    letter-spacing:.5px;
+}
+
+/* PLAYER FEATURE */
+
+.player-feature{
+    min-height:510px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    background:var(--navy-deep);
+}
+
+.player-feature-image{
+    position:absolute;
+    inset:0;
+    background:
+        linear-gradient(90deg,rgba(4,13,25,.96) 0%,rgba(4,13,25,.82) 43%,rgba(4,13,25,.24) 100%),
+        url("about-player.jpg") center 38%/cover no-repeat;
+}
+
+.player-feature-content{
+    position:relative;
+    z-index:2;
+    padding:95px 0;
+    max-width:650px;
+}
+
+.player-feature .section-label{
+    color:var(--gold-light);
+}
+
+.player-feature h2{
+    color:white;
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(42px,6vw,68px);
+    line-height:1.04;
+    letter-spacing:-2.5px;
+}
+
+.player-feature h2 span{
+    color:var(--gold-light);
+}
+
+.player-feature p{
+    color:rgba(255,255,255,.7);
+    font-size:14px;
+    margin-top:23px;
+    max-width:480px;
+    line-height:1.9;
+}
+
+.feature-line{
+    width:60px;
+    height:3px;
+    background:var(--gold);
+    margin-top:28px;
+}
+
+/* FACILITIES VIDEO */
+
+.facilities-section{
+    background:var(--light);
+}
+
+.facilities-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:65px;
+    align-items:center;
+}
+
+.facility-video{
+    position:relative;
+    width:100%;
+    height:390px;
+    background:var(--navy);
+    overflow:hidden;
+    border-radius:4px;
+}
+
+.facility-video video{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+    background:var(--navy);
+}
+
+.video-label{
+    position:absolute;
+    top:16px;
+    left:16px;
+    display:flex;
+    align-items:center;
+    gap:9px;
+    background:rgba(4,13,25,.8);
+    color:white;
+    padding:9px 13px;
+    border-radius:4px;
+    font-size:9px;
+    font-weight:800;
+    letter-spacing:1.3px;
+    pointer-events:none;
+}
+
+.video-dot{
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:var(--gold);
+    box-shadow:0 0 10px rgba(200,164,93,.7);
+}
+
+.facilities-copy p{
+    color:var(--muted);
+    font-size:14px;
+    line-height:2;
+    margin-top:19px;
+}
+
+.facility-note{
+    padding:16px 18px;
+    margin-top:23px;
+    border-left:3px solid var(--gold);
+    background:white;
+    color:#526174;
+    font-size:12px;
+    line-height:1.9;
+}
+
+/* COMMUNITY */
+
+.community-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:65px;
+    align-items:center;
+}
+
+.community-copy p{
+    color:var(--muted);
+    font-size:14px;
+    line-height:2;
+    margin-top:19px;
+}
+
+.community-visual{
+    position:relative;
+}
+
+.community-visual img{
+    width:100%;
+    height:390px;
+    object-fit:cover;
+    border-radius:4px;
+    background:var(--light-blue);
+}
+
+.community-caption{
+    position:absolute;
+    left:-20px;
+    bottom:22px;
+    max-width:250px;
+    background:var(--gold);
+    color:var(--navy);
+    padding:17px 20px;
+    font-family:'Space Grotesk',sans-serif;
+    font-size:16px;
+    font-weight:700;
+    line-height:1.4;
+}
+
+/* CTA */
+
+.join-section{
+    background:var(--navy);
+    padding:85px 0;
+    position:relative;
+    overflow:hidden;
+}
+
+.join-section::after{
+    content:"SSFA";
+    position:absolute;
+    right:-20px;
+    bottom:-90px;
+    font-family:'Space Grotesk',sans-serif;
+    font-size:230px;
+    font-weight:700;
+    color:rgba(255,255,255,.025);
+    pointer-events:none;
+}
+
+.join-content{
+    position:relative;
+    z-index:2;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:35px;
+}
+
+.join-copy{
+    max-width:650px;
+}
+
+.join-copy .section-label{
+    color:var(--gold-light);
+}
+
+.join-copy h2{
+    color:white;
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(30px,4vw,45px);
+    line-height:1.15;
+    letter-spacing:-1.5px;
+}
+
+.join-copy p{
+    color:rgba(255,255,255,.62);
+    font-size:13px;
+    margin-top:15px;
+    line-height:1.9;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#030a13;
+    color:white;
+    padding:70px 0 25px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr 1fr;
+    gap:45px;
+    padding-bottom:45px;
+}
+
+.footer-brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:20px;
+}
+
+.footer-brand img{
+    width:47px;
+    height:52px;
+    object-fit:contain;
+}
+
+.footer-brand strong{
+    display:block;
+    font-family:'Space Grotesk',sans-serif;
+    font-size:14px;
+}
+
+.footer-brand span{
+    display:block;
+    color:var(--gold-light);
+    font-size:9px;
+    letter-spacing:1.5px;
+    margin-top:4px;
+}
+
+.footer-about{
+    max-width:300px;
+    color:rgba(255,255,255,.48);
+    font-size:12px;
+    line-height:1.9;
+}
+
+.footer-column h4{
+    color:white;
+    font-family:'Space Grotesk',sans-serif;
+    font-size:13px;
+    margin-bottom:20px;
+}
+
+.footer-column a,
+.footer-column p{
+    display:block;
+    color:rgba(255,255,255,.52);
+    font-size:11px;
+    margin-bottom:12px;
+    line-height:1.7;
+    transition:.2s;
+}
+
+.footer-column a:hover{
+    color:var(--gold-light);
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,.1);
+    padding-top:22px;
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    color:rgba(255,255,255,.38);
+    font-size:10px;
+}
+
+.footer-bottom span{
+    color:var(--gold-light);
+}
+
+/* REVEAL ANIMATIONS */
+
+.reveal{
+    opacity:0;
+    transform:translateY(25px);
+    transition:opacity .7s ease,transform .7s ease;
+}
+
+.reveal.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* FOCUS */
+
+a:focus-visible,
+button:focus-visible,
+video:focus-visible{
+    outline:3px solid var(--gold);
+    outline-offset:4px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+    .nav-links{
+        gap:17px;
+    }
+
+    .nav-links a{
+        font-size:11px;
+    }
+
+    .philosophy-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .story-grid,
+    .education-grid,
+    .facilities-grid,
+    .community-grid,
+    .representation-grid{
+        gap:40px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:780px){
+    .container{
+        width:min(100% - 32px,var(--max));
+    }
+
+    .section{
+        padding:75px 0;
+    }
+
+    .navbar{
+        height:72px;
+    }
+
+    .brand img{
+        width:42px;
+        height:47px;
+    }
+
+    .brand-name{
+        font-size:12px;
+    }
+
+    .brand-sub{
+        font-size:8px;
+    }
+
+    .menu-toggle{
+        display:grid;
+        place-items:center;
+        position:relative;
+        z-index:1002;
+    }
+
+    .nav-links{
+        position:fixed;
+        top:0;
+        right:-100%;
+        width:min(340px,85%);
+        height:100dvh;
+        padding:110px 30px 40px;
+        background:white;
+        display:flex;
+        flex-direction:column;
+        align-items:stretch;
+        gap:0;
+        box-shadow:-20px 0 50px rgba(0,0,0,.12);
+        transition:right .35s ease;
+        z-index:1001;
+        overflow-y:auto;
+    }
+
+    .nav-links.open{
+        right:0;
+    }
+
+    .nav-links a{
+        padding:16px 0;
+        border-bottom:1px solid var(--border);
+        font-size:14px;
+    }
+
+    .nav-links a.active::after{
+        display:none;
+    }
+
+    .nav-links .nav-cta{
+        margin-top:20px;
+        text-align:center;
+        border:0;
+        padding:14px;
+    }
+
+    .about-hero{
+        min-height:530px;
+    }
+
+    .about-hero .container{
+        padding-top:75px;
+        padding-bottom:75px;
+    }
+
+    .hero-title{
+        letter-spacing:-2px;
+    }
+
+    .hero-description{
+        font-size:13px;
+    }
+
+    .facts-grid{
+        grid-template-columns:1fr;
+    }
+
+    .fact,
+    .fact:first-child{
+        border-left:0;
+        border-right:0;
+        border-bottom:1px solid var(--border);
+        padding:19px 5px;
+    }
+
+    .story-grid,
+    .education-grid,
+    .pathways-grid,
+    .facilities-grid,
+    .community-grid,
+    .representation-grid{
+        grid-template-columns:1fr;
+        gap:40px;
+    }
+
+    .story-visual{
+        max-width:550px;
+        margin:auto;
+        width:100%;
+    }
+
+    .story-image{
+        height:390px;
+    }
+
+    .story-year{
+        left:0;
+    }
+
+    .vision-grid{
+        grid-template-columns:1fr;
+    }
+
+    .vision-card{
+        padding:29px;
+    }
+
+    .education-visual{
+        min-height:330px;
+    }
+
+    .facility-video{
+        height:330px;
+    }
+
+    .community-visual img{
+        height:330px;
+    }
+
+    .community-caption{
+        left:0;
+    }
+
+    .representation-grid{
+        gap:35px;
+    }
+
+    .player-feature{
+        min-height:470px;
+    }
+
+    .player-feature-content{
+        padding:75px 0;
+    }
+
+    .join-content{
+        align-items:flex-start;
+        flex-direction:column;
+    }
+
+    .footer-grid{
+        gap:35px 25px;
+    }
+}
+
+@media(max-width:480px){
+    .announcement{
+        font-size:8px;
+        letter-spacing:.8px;
+    }
+
+    .section{
+        padding:65px 0;
+    }
+
+    .section-title{
+        font-size:34px;
+        letter-spacing:-1.2px;
+    }
+
+    .hero-title{
+        font-size:48px;
+    }
+
+    .hero-actions{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .hero-actions .btn{
+        width:100%;
+    }
+
+    .story-image{
+        height:310px;
+    }
+
+    .philosophy-grid{
+        grid-template-columns:1fr 1fr;
+        gap:10px;
+    }
+
+    .philosophy-card{
+        padding:19px 14px;
+    }
+
+    .philosophy-card h3{
+        font-size:14px;
+    }
+
+    .philosophy-card p{
+        font-size:11px;
+    }
+
+    .philosophy-icon{
+        width:40px;
+        height:40px;
+        margin-bottom:17px;
+    }
+
+    .vision-card{
+        padding:24px;
+    }
+
+    .vision-card h3{
+        font-size:23px;
+    }
+
+    .education-overlay{
+        padding:22px;
+    }
+
+    .education-overlay h3{
+        font-size:23px;
+    }
+
+    .pathway-item{
+        padding:15px;
+        gap:12px;
+    }
+
+    .pathway-icon{
+        width:38px;
+        height:38px;
+    }
+
+    .player-feature h2{
+        font-size:43px;
+    }
+
+    .facility-video,
+    .community-visual img{
+        height:280px;
+    }
+
+    .certificate-frame{
+        padding:9px;
+    }
+
+    .certificate-status{
+        top:17px;
+        left:17px;
+        font-size:8px;
+        padding:7px 9px;
+    }
+
+    .representation-detail{
+        gap:10px;
+        font-size:11px;
+    }
+
+    .join-section{
+        padding:70px 0;
+    }
+
+    .join-copy h2{
+        font-size:32px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+        gap:30px 18px;
+    }
+
+    .footer-grid > div:first-child{
+        grid-column:1/-1;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        line-height:1.7;
+    }
+}
+
+@media(prefers-reduced-motion:reduce){
+    *,
+    *::before,
+    *::after{
+        scroll-behavior:auto!important;
+        animation-duration:.01ms!important;
+        animation-iteration-count:1!important;
+        transition-duration:.01ms!important;
+    }
+
+    .reveal{
+        opacity:1;
+        transform:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    <span>SUPER STAR FOOTBALL ACADEMY</span>
+    &nbsp; | &nbsp; DEVELOPING YOUNG FOOTBALL TALENT SINCE 2024
+</div>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container navbar">
+
+        <a href="index.html" class="brand" aria-label="Super Star Football Academy home">
+            <img src="logo.png" alt="SSFA crest">
+            <div class="brand-text">
+                <span class="brand-name">SUPER STAR FOOTBALL</span>
+                <span class="brand-sub">FOOTBALL ACADEMY</span>
+            </div>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="players.html">Players</a>
+            <a href="coaches.html">Coaches</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="matches.html">Matches</a>
+            <a href="achievements.html">Achievements</a>
+            <a href="contact.html" class="nav-cta">Join the Academy ↗</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+            ☰
+        </button>
+
+    </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="about-hero">
+    <div class="hero-background"></div>
+
+    <div class="container">
+        <div class="hero-content reveal">
+
+            <div class="hero-kicker">GET TO KNOW SSFA</div>
+
+            <h1 class="hero-title">
+                The Story<br>
+                Behind <span>SSFA.</span>
+            </h1>
+
+            <p class="hero-description">
+                Every great football journey begins with an opportunity.
+                Discover the story, purpose and commitment behind Super
+                Star Football Academy — a grassroots football academy
+                dedicated to developing young talent in Minna, Nigeria.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#our-story" class="btn btn-primary">Discover Our Story ↗</a>
+                <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="hero-bottom"></div>
+</section>
+
+<!-- QUICK FACTS -->
+<section class="quick-facts">
+    <div class="container facts-grid">
+
+        <div class="fact">
+            <div class="fact-icon">⚽</div>
+            <div>
+                <strong>Since 2024</strong>
+                <span>Our Foundation</span>
+            </div>
+        </div>
+
+        <div class="fact">
+            <div class="fact-icon">📍</div>
+            <div>
+                <strong>Minna, Nigeria</strong>
+                <span>Our Home</span>
+            </div>
+        </div>
+
+        <div class="fact">
+            <div class="fact-icon">✦</div>
+            <div>
+                <strong>Youth Development</strong>
+                <span>Our Focus</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- OUR STORY -->
+<section class="section" id="our-story">
+    <div class="container story-grid">
+
+        <div class="story-visual reveal">
+            <img
+                src="team.jpg"
+                alt="Super Star Football Academy players"
+                class="story-image"
+                onerror="this.style.background='#10243d';this.style.visibility='hidden';"
+            >
+
+            <div class="story-image-frame"></div>
+
+            <div class="story-year">
+                <strong>2024</strong>
+                <span>Where Our Story Began</span>
+            </div>
+        </div>
+
+        <div class="story-copy reveal">
+
+            <div class="section-label">OUR STORY</div>
+
+            <h2 class="section-title">
+                Built on a passion for the beautiful game.
+            </h2>
+
+            <p>
+                Super Star Football Academy was established in 2024
+                in Minna, Niger State, with a commitment to creating
+                opportunities for young footballers to discover,
+                develop and express their abilities.
+            </p>
+
+            <p>
+                We believe that talent deserves guidance, discipline
+                and an environment where young players can grow.
+                Through organised training and football activities,
+                we encourage our players to improve their skills,
+                understand the game and develop confidence.
+            </p>
+
+            <p>
+                Our journey is about more than preparing players for
+                matches. It is about helping young people build
+                positive habits, respect others and pursue their
+                ambitions with determination.
+            </p>
+
+            <div class="story-highlight">
+                We are committed to giving young footballers a
+                foundation on which they can build their future.
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- VISION AND MISSION -->
+<section class="section vision-section">
+    <div class="container">
+
+        <div class="vision-heading reveal">
+            <div class="section-label">OUR PURPOSE</div>
+
+            <h2 class="section-title">
+                What drives us forward.
+            </h2>
+
+            <p class="section-description">
+                Our direction is guided by a clear purpose:
+                developing young footballers while helping them
+                become responsible and confident individuals.
+            </p>
+        </div>
+
+        <div class="vision-grid">
+
+            <article class="vision-card reveal">
+                <div class="vision-number">01 / OUR VISION</div>
+
+                <h3>Creating opportunities through football.</h3>
+
+                <p>
+                    To become a recognised grassroots football
+                    academy that develops talented, disciplined
+                    and responsible young footballers, while
+                    creating pathways for them to pursue greater
+                    opportunities in the game.
+                </p>
+            </article>
+
+            <article class="vision-card reveal">
+                <div class="vision-number">02 / OUR MISSION</div>
+
+                <h3>Developing players. Building character.</h3>
+
+                <p>
+                    To provide young footballers with structured
+                    training, guidance and opportunities to improve
+                    their technical, tactical and personal abilities
+                    through football, education and positive values.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- DEVELOPMENT PHILOSOPHY -->
+<section class="section">
+    <div class="container">
+
+        <div class="philosophy-heading reveal">
+            <div class="section-label">PLAYER DEVELOPMENT</div>
+
+            <h2 class="section-title">
+                More than skills.<br>
+                A complete development approach.
+            </h2>
+
+            <p class="section-description">
+                We believe that developing a footballer requires
+                more than improving what happens on the pitch.
+                Our approach places importance on football ability,
+                personal discipline and individual growth.
+            </p>
+        </div>
+
+        <div class="philosophy-grid">
+
+            <article class="philosophy-card reveal">
+                <div class="philosophy-icon">⚽</div>
+                <h3>Technical & Tactical Development</h3>
+                <p>
+                    Improving ball control, passing, movement,
+                    decision-making, game awareness and
+                    understanding of football.
+                </p>
+            </article>
+
+            <article class="philosophy-card reveal">
+                <div class="philosophy-icon">✦</div>
+                <h3>Discipline & Character</h3>
+                <p>
+                    Encouraging responsibility, respect,
+                    commitment, confidence and a positive
+                    attitude towards learning.
+                </p>
+            </article>
+
+            <article class="philosophy-card reveal">
+                <div class="philosophy-icon">♧</div>
+                <h3>Teamwork & Sportsmanship</h3>
+                <p>
+                    Teaching players to work together,
+                    respect teammates and opponents,
+                    and appreciate the spirit of the game.
+                </p>
+            </article>
+
+            <article class="philosophy-card reveal">
+                <div class="philosophy-icon">◇</div>
+                <h3>Education & Personal Growth</h3>
+                <p>
+                    Encouraging players to value education,
+                    develop life skills and prepare for
+                    opportunities beyond football.
+                </p>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section education-section">
+    <div class="container education-grid">
+
+        <div class="education-copy reveal">
+
+            <div class="section-label">BEYOND THE PITCH</div>
+
+            <h2 class="section-title">
+                A future beyond football.
+            </h2>
+
+            <p>
+                We encourage our players to take their education
+                seriously while pursuing their football ambitions.
+                We believe that every player deserves a future
+                beyond football.
+            </p>
+
+            <p>
+                Football can create valuable opportunities, but
+                education and personal development remain
+                important parts of a young person's journey.
+                We want our players to understand the value
+                of learning and making responsible decisions.
+            </p>
+
+            <div class="education-points">
+
+                <div class="education-point">
+                    <span class="check">✓</span>
+                    <span>Take education seriously.</span>
+                </div>
+
+                <div class="education-point">
+                    <span class="check">✓</span>
+                    <span>Build positive habits and responsibility.</span>
+                </div>
+
+                <div class="education-point">
+                    <span class="check">✓</span>
+                    <span>Prepare for life beyond the football pitch.</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="education-visual reveal">
+
+            <img
+                src="u13-team.jpg"
+                alt="Young footballers at Super Star Football Academy"
+                onerror="this.style.display='none';"
+            >
+
+            <div class="education-overlay">
+                <span>OUR BELIEF</span>
+                <h3>Developing footballers. Preparing for life.</h3>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- PROFESSIONAL PATHWAYS -->
+<section class="section">
+    <div class="container pathways-grid">
+
+        <div class="pathways-copy reveal">
+
+            <div class="section-label">FUTURE OPPORTUNITIES</div>
+
+            <h2 class="section-title">
+                Helping talent reach its potential.
+            </h2>
+
+            <p>
+                Every young footballer deserves the opportunity
+                to develop and demonstrate their abilities.
+                We work towards creating opportunities for
+                talented players through competitive matches,
+                scouting, football showcases and international
+                exposure.
+            </p>
+
+            <p>
+                Our aim is to help players gain valuable football
+                experience and make progress towards their
+                individual ambitions.
+            </p>
+
+        </div>
+
+        <div class="pathway-list">
+
+            <article class="pathway-item reveal">
+                <div class="pathway-icon">⚽</div>
+                <div>
+                    <h3>Competitive Football</h3>
+                    <p>
+                        Giving players opportunities to test
+                        themselves, gain match experience
+                        and improve their understanding of the game.
+                    </p>
+                </div>
+            </article>
+
+            <article class="pathway-item reveal">
+                <div class="pathway-icon">◎</div>
+                <div>
+                    <h3>Scouting & Showcases</h3>
+                    <p>
+                        Working towards opportunities for
+                        talented players to demonstrate their
+                        abilities in football environments.
+                    </p>
+                </div>
+            </article>
+
+            <article class="pathway-item reveal">
+                <div class="pathway-icon">✈</div>
+                <div>
+                    <h3>International Exposure</h3>
+                    <p>
+                        Encouraging opportunities that allow
+                        players to experience football development
+                        beyond their immediate environment.
+                    </p>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- FCV INTERNATIONAL REPRESENTATION -->
+<section class="section representation-section">
+    <div class="container representation-grid">
+
+        <div class="reveal">
+
+            <div class="certificate-frame">
+
+                <span class="certificate-status">
+                    Expired
+                </span>
+
+                <img
+                    src="fcv-certificate.jpg"
+                    alt="FCV International Football Academy Certificate of Representation issued to Super Star Football Academy"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <p class="certificate-caption">
+                FCV International Football Academy — Certificate of Representation
+            </p>
+
+        </div>
+
+        <div class="representation-copy reveal">
+
+            <div class="section-label">INTERNATIONAL REPRESENTATION</div>
+
+            <h2>
+                A record of international representation.
+            </h2>
+
+            <p>
+                Super Star Football Academy received a Certificate
+                of Representation from FCV International Football
+                Academy, recognising SSFA as an authorised
+                recruitment representative during the period
+                stated on the certificate.
+            </p>
+
+            <p>
+                The certificate is displayed here as a record
+                of this previous representation authorisation.
+                Its validity period has now ended.
+            </p>
+
+            <div class="representation-details">
+
+                <div class="representation-detail">
+                    <span>Organisation</span>
+                    <strong>FCV International Football Academy</strong>
+                </div>
+
+                <div class="representation-detail">
+                    <span>Certificate issued to</span>
+                    <strong>Super Star Football Academy</strong>
+                </div>
+
+                <div class="representation-detail">
+                    <span>Valid from</span>
+                    <strong>3 December 2025</strong>
+                </div>
+
+                <div class="representation-detail">
+                    <span>Valid until</span>
+                    <strong>3 December 2026</strong>
+                </div>
+
+            </div>
+
+            <div class="expired-notice">
+                <strong>EXPIRED — 3 DECEMBER 2026</strong>
+                This certificate is displayed for historical
+                reference only. It does not represent current
+                authorisation or an active recruitment agreement.
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- EDITORIAL PLAYER FEATURE -->
+<section class="player-feature">
+    <div class="player-feature-image"></div>
+
+    <div class="container">
+        <div class="player-feature-content reveal">
+
+            <div class="section-label">THE SSFA APPROACH</div>
+
+            <h2>
+                MORE THAN<br>
+                <span>FOOTBALL.</span>
+            </h2>
+
+            <p>
+                Building character. Developing talent.
+                Creating opportunities. Every training
+                session is another opportunity to learn,
+                improve and move closer to a dream.
+            </p>
+
+            <div class="feature-line"></div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FACILITIES / TRAINING VIDEO -->
+<section class="section facilities-section">
+    <div class="container facilities-grid">
+
+        <div class="reveal">
+
+            <div class="facility-video">
+
+                <video
+                    controls
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    poster="training-1.jpg"
+                    aria-label="Super Star Football Academy training session"
+                >
+                    <source src="training-environment.mp4" type="video/mp4">
+                    Your browser does not support video playback.
+                </video>
+
+                <div class="video-label">
+                    <span class="video-dot"></span>
+                    SSFA TRAINING ENVIRONMENT
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="facilities-copy reveal">
+
+            <div class="section-label">OUR TRAINING ENVIRONMENT</div>
+
+            <h2 class="section-title">
+                A place to learn, train and grow.
+            </h2>
+
+            <p>
+                Super Star Football Academy is committed to
+                providing a safe, supportive and organised
+                training environment where young footballers
+                can learn, develop and demonstrate their abilities.
+            </p>
+
+            <p>
+                Regular football activities take place around
+                London Street, Area 2, Minna, and other designated
+                training venues, including Ahmadu Bahago Sports
+                Complex, subject to facility access and approval.
+            </p>
+
+            <p>
+                We continue to seek partnerships and institutional
+                support to improve training infrastructure,
+                equipment and player welfare.
+            </p>
+
+            <div class="facility-note">
+                Our priority is to create a positive environment
+                where players can develop their football abilities
+                while learning the importance of discipline,
+                respect and teamwork.
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- COMMUNITY -->
+<section class="section">
+    <div class="container community-grid">
+
+        <div class="community-copy reveal">
+
+            <div class="section-label">COMMUNITY DEVELOPMENT</div>
+
+            <h2 class="section-title">
+                Football brings people together.
+            </h2>
+
+            <p>
+                We recognise football as a powerful instrument
+                for bringing communities together, empowering
+                young people and promoting positive social values.
+            </p>
+
+            <p>
+                Through our community leagues, grassroots
+                competitions, youth engagement programmes
+                and football development initiatives, we provide
+                young people with opportunities to discover
+                their potential and develop meaningful life skills.
+            </p>
+
+            <p>
+                We believe that football can make a positive
+                contribution to communities by encouraging
+                teamwork, friendship, respect and a sense
+                of belonging.
+            </p>
+
+        </div>
+
+        <div class="community-visual reveal">
+
+            <img
+                src="u15-team.jpg"
+                alt="Super Star Football Academy team"
+                onerror="this.style.background='#10243d';this.style.visibility='hidden';"
+            >
+
+            <div class="community-caption">
+                Growing together through the beautiful game.
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- JOIN CTA -->
+<section class="join-section">
+    <div class="container join-content">
+
+        <div class="join-copy reveal">
+
+            <div class="section-label">YOUR JOURNEY STARTS HERE</div>
+
+            <h2>
+                Have the passion?<br>
+                We welcome your ambition.
+            </h2>
+
+            <p>
+                Whether you are a young footballer looking to
+                develop your abilities or a parent seeking a
+                positive football environment, get in touch
+                with Super Star Football Academy.
+            </p>
+
+        </div>
+
+        <div class="reveal">
+            <a href="contact.html" class="btn btn-primary">
+                Enquire About Joining ↗
+            </a>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <a href="index.html" class="footer-brand">
+                    <img src="logo.png" alt="SSFA crest">
+                    <div>
+                        <strong>SUPER STAR FOOTBALL</strong>
+                        <span>ACADEMY · MINNA</span>
+                    </div>
+                </a>
+
+                <p class="footer-about">
+                    Developing young football talent through
+                    football education, discipline, teamwork
+                    and opportunities. Established in 2024
+                    in Minna, Niger State, Nigeria.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Explore</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="players.html">Our Players</a>
+                <a href="coaches.html">Our Coaches</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Academy</h4>
+                <a href="gallery.html">Gallery</a>
+                <a href="matches.html">Matches</a>
+                <a href="achievements.html">Achievements</a>
+                <a href="contact.html">Join the Academy</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <p>No. 9, London Street,<br>Area 2, Minna,<br>Niger State, Nigeria.</p>
+                <a href="tel:+2348037020399">08037020399</a>
+                <a href="https://wa.me/2348037020399" target="_blank" rel="noopener">WhatsApp ↗</a>
+                <a href="https://www.tiktok.com/@superstarfootballacademy" target="_blank" rel="noopener">TikTok ↗</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Super Star Football Academy. All rights reserved.</p>
+            <p>Built around <span>passion, discipline & development.</span></p>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+/* MOBILE NAVIGATION */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+function closeMenu(){
+    navLinks.classList.remove("open");
+    document.body.classList.remove("menu-open");
+    menuToggle.setAttribute("aria-expanded","false");
+    menuToggle.setAttribute("aria-label","Open navigation menu");
+    menuToggle.textContent = "☰";
+}
+
+menuToggle.addEventListener("click",function(){
+
+    const isOpen = navLinks.classList.toggle("open");
+
+    document.body.classList.toggle("menu-open",isOpen);
+
+    menuToggle.setAttribute("aria-expanded",String(isOpen));
+
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+
+    menuToggle.textContent = isOpen ? "×" : "☰";
+});
+
+navLinks.querySelectorAll("a").forEach(link=>{
+    link.addEventListener("click",closeMenu);
+});
+
+document.addEventListener("keydown",function(event){
+    if(event.key === "Escape"){
+        closeMenu();
+    }
+});
+
+window.addEventListener("resize",function(){
+    if(window.innerWidth > 780){
+        closeMenu();
+    }
+});
+
+/* FOOTER YEAR */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+/* SCROLL REVEAL */
+
+const revealElements = document.querySelectorAll(".reveal");
+
+if("IntersectionObserver" in window){
+
+    const observer = new IntersectionObserver((entries,obs)=>{
+
+        entries.forEach(entry=>{
+
+            if(entry.isIntersecting){
+                entry.target.classList.add("visible");
+                obs.unobserve(entry.target);
+            }
+
+        });
+
+    },{
+        threshold:.12,
+        rootMargin:"0px 0px -35px 0px"
+    });
+
+    revealElements.forEach(element=>{
+        observer.observe(element);
+    });
+
+}else{
+
+    revealElements.forEach(element=>{
+        element.classList.add("visible");
+    });
+
+}
+</script>
+
+</body>
+</html>
