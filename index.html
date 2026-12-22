@@ -634,8 +634,9 @@ a:focus-visible{
 
 .squad-grid{
     display:grid;
-    grid-template-columns:repeat(3,1fr);
+    grid-template-columns:repeat(2,minmax(0,1fr));
     gap:20px;
+    max-width:900px;
 }
 
 .squad-card{
@@ -1320,7 +1321,7 @@ a:focus-visible{
     font-size:9px;
 }
 
-/* IMAGE FALLBACK - FIXED */
+/* IMAGE FALLBACK */
 
 .image-fallback{
     position:relative;
@@ -1334,8 +1335,6 @@ a:focus-visible{
     height:100%;
     object-fit:cover;
 }
-
-/* This placeholder appears ONLY when an image fails */
 
 .image-fallback.is-missing::after{
     content:"SUPER STAR FOOTBALL ACADEMY";
@@ -1704,7 +1703,7 @@ a:focus-visible{
             <a href="index.html" class="active" aria-current="page">Home</a>
             <a href="about.html">About</a>
             <a href="players.html">Players</a>
-            <a href="coaches.html">Coaches</a>
+            <a href="management.html">Management</a>
             <a href="gallery.html">Gallery</a>
             <a href="matches.html">Matches</a>
             <a href="achievements.html">Achievements</a>
@@ -1767,8 +1766,6 @@ a:focus-visible{
 
             <div class="hero-image-wrap image-fallback">
 
-                <!-- MAIN TEAM PHOTO: team.jpg | 1600 x 1067 px | 3:2 -->
-
                 <img
                     src="team.jpg"
                     alt="Players of Super Star Football Academy"
@@ -1805,18 +1802,18 @@ a:focus-visible{
         </div>
 
         <div class="fact">
-            <strong>30</strong>
+            <strong>60+</strong>
             <span>Players</span>
         </div>
 
         <div class="fact">
-            <strong>03</strong>
-            <span>Coaches</span>
+            <strong>02</strong>
+            <span>Active Squads</span>
         </div>
 
         <div class="fact">
-            <strong>4 PM</strong>
-            <span>Daily Training</span>
+            <strong>4–6 PM</strong>
+            <span>Training Time</span>
         </div>
 
     </div>
@@ -1874,12 +1871,12 @@ a:focus-visible{
 
                 <div class="about-point">
                     <span class="point-icon">✓</span>
-                    Daily Training
+                    Age-Based Training
                 </div>
 
                 <div class="about-point">
                     <span class="point-icon">✓</span>
-                    Three Coaches
+                    Academy Management
                 </div>
 
                 <div class="about-point">
@@ -1910,12 +1907,12 @@ a:focus-visible{
             <div class="section-label">Our Teams</div>
 
             <h2>
-                Three Squads.<br>
+                Two Squads.<br>
                 One Academy.
             </h2>
 
             <p>
-                Explore the different age categories at Super Star
+                Explore the two age categories at Super Star
                 Football Academy and discover the players representing
                 each squad.
             </p>
@@ -1927,8 +1924,6 @@ a:focus-visible{
             <article class="squad-card reveal">
 
                 <div class="squad-image image-fallback">
-
-                    <!-- UNDER-13 TEAM PHOTO: u13-team.jpg | 1200 x 900 px | 4:3 -->
 
                     <img
                         src="u13-team.jpg"
@@ -1965,7 +1960,7 @@ a:focus-visible{
 
                 <div class="squad-image image-fallback">
 
-                    <!-- UNDER-15 TEAM PHOTO: u17-team.jpg | 1200 x 900 px | 4:3 -->
+                    <!-- UNDER-15 TEAM PHOTO: u15-team.jpg | 1200 x 900 px | 4:3 -->
 
                     <img
                         src="u15-team.jpg"
@@ -1998,7 +1993,6 @@ a:focus-visible{
 
             </article>
 
-        
         </div>
 
     </div>
@@ -2085,8 +2079,6 @@ a:focus-visible{
 
             <div class="dauda-portrait image-fallback">
 
-                <!-- DAUDA PORTRAIT: dauda-umar.jpg | 1200 x 1500 px | 4:5 -->
-
                 <img
                     src="dauda-umar.jpg"
                     alt="Dauda Umar"
@@ -2129,18 +2121,18 @@ a:focus-visible{
             <div class="dauda-stats">
 
                 <div class="dauda-stat">
-                    <strong>45</strong>
-                    <span>Minutes Played</span>
+                    <strong>15</strong>
+                    <span>Matches Played</span>
                 </div>
 
                 <div class="dauda-stat">
-                    <strong>01</strong>
-                    <span>Brilliant Assist</span>
+                    <strong>06</strong>
+                    <span>Assists</span>
                 </div>
 
                 <div class="dauda-stat">
-                    <strong>01</strong>
-                    <span>Match Award</span>
+                    <strong>03</strong>
+                    <span>MVP Awards</span>
                 </div>
 
             </div>
@@ -2150,22 +2142,20 @@ a:focus-visible{
                 <div class="award-star">★</div>
 
                 <div>
-                    <strong>OVERALL BEST PLAYER OF THE MATCH</strong>
-                    <small>Recognition for an outstanding performance.</small>
+                    <strong>3-TIME MOST VALUABLE PLAYER</strong>
+                    <small>Recognised for outstanding performances.</small>
                 </div>
 
             </div>
 
             <p class="dauda-story">
-                His performance was praised for its quality,
-                creativity, teamwork and determination. It is a
-                proud moment to celebrate this football journey
-                and the opportunities that lie ahead.
+                His football journey reflects dedication, creativity,
+                teamwork and determination. His progress is a proud
+                moment for the academy and an inspiration to other
+                young players pursuing their football ambitions.
             </p>
 
             <div class="dauda-celebration image-fallback">
-
-                <!-- DAUDA CELEBRATION: dauda-celebration.jpg | 1200 x 900 px | 4:3 -->
 
                 <img
                     src="dauda-celebration.jpg"
@@ -2179,8 +2169,6 @@ a:focus-visible{
 
             <div class="dauda-video">
 
-                <!-- DAUDA VIDEO: dauda-umar.mp4 | 1920 x 1080 px | 16:9 -->
-
                 <video
                     controls
                     preload="metadata"
@@ -2188,7 +2176,7 @@ a:focus-visible{
                     playsinline
                 >
 
-                    <source src="dauda-video.mp4" type="video/mp4">
+                    <source src="dauda-umar.mp4" type="video/mp4">
 
                     Your browser does not support video playback.
 
@@ -2235,8 +2223,6 @@ a:focus-visible{
 
                 <div class="achievement-image image-fallback">
 
-                    <!-- FIRST TROPHY PHOTO: trophy-1.jpg | 1200 x 900 px | 4:3 -->
-
                     <img
                         src="trophy-1.jpg"
                         alt="Super Star Football Academy trophy"
@@ -2265,8 +2251,6 @@ a:focus-visible{
             <article class="achievement-card reveal">
 
                 <div class="achievement-image image-fallback">
-
-                    <!-- SECOND TROPHY PHOTO: trophy-2.jpg | 1200 x 900 px | 4:3 -->
 
                     <img
                         src="trophy-2.jpg"
@@ -2334,19 +2318,24 @@ a:focus-visible{
             <p>
                 Consistency is an important part of football development.
                 SSFA provides regular training opportunities for players
-                who want to learn, practise and improve.
+                in both age categories who want to learn, practise and improve.
             </p>
 
             <div class="training-details">
 
                 <div class="training-detail">
-                    <span>Training Days</span>
-                    <strong>Every Day</strong>
+                    <span>Under-15 Training Days</span>
+                    <strong>Sunday – Wednesday</strong>
+                </div>
+
+                <div class="training-detail">
+                    <span>Under-13 Training Days</span>
+                    <strong>Thursday – Saturday</strong>
                 </div>
 
                 <div class="training-detail">
                     <span>Training Time</span>
-                    <strong>4:00 PM</strong>
+                    <strong>4:00 PM – 6:00 PM</strong>
                 </div>
 
                 <div class="training-detail">
@@ -2371,11 +2360,11 @@ a:focus-visible{
 
             <div class="training-visual-content">
 
-                <small>Daily Training</small>
+                <small>Academy Training Hours</small>
 
-                <strong>4:00 PM</strong>
+                <strong>4–6 PM</strong>
 
-                <span>EVERY DAY · COMMUNITY PITCH</span>
+                <span>U13 & U15 · COMMUNITY PITCH</span>
 
             </div>
 
@@ -2445,15 +2434,15 @@ a:focus-visible{
             <a href="players.html" class="explore-card reveal">
                 <div>
                     <h3>Our Players</h3>
-                    <p>Meet our three squads.</p>
+                    <p>Meet our two active squads.</p>
                 </div>
                 <span class="explore-arrow">↗</span>
             </a>
 
-            <a href="coaches.html" class="explore-card reveal">
+            <a href="management.html" class="explore-card reveal">
                 <div>
-                    <h3>Our Coaches</h3>
-                    <p>Discover our coaching team.</p>
+                    <h3>Management</h3>
+                    <p>Meet the people behind the academy.</p>
                 </div>
                 <span class="explore-arrow">↗</span>
             </a>
@@ -2536,7 +2525,7 @@ a:focus-visible{
                     <a href="index.html">Home</a>
                     <a href="about.html">About Us</a>
                     <a href="players.html">Our Players</a>
-                    <a href="coaches.html">Our Coaches</a>
+                    <a href="management.html">Management</a>
                     <a href="gallery.html">Gallery</a>
                     <a href="matches.html">Matches</a>
                     <a href="achievements.html">Achievements</a>
@@ -2552,8 +2541,9 @@ a:focus-visible{
                 <div class="footer-links">
 
                     <span>Niger State, Nigeria</span>
-                    <span>Training: Every Day</span>
-                    <span>Time: 4:00 PM</span>
+                    <span>U15: Sunday – Wednesday</span>
+                    <span>U13: Thursday – Saturday</span>
+                    <span>Time: 4:00 PM – 6:00 PM</span>
                     <span>Venue: Community Pitch</span>
                     <span>Training Fees: Free</span>
 
@@ -2718,7 +2708,7 @@ if('IntersectionObserver' in window){
 
 }
 
-/* IMAGE FALLBACK - FIXED */
+/* IMAGE FALLBACK */
 
 document.querySelectorAll('.image-fallback img').forEach(function(img){
 

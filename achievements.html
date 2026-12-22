@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+
+<title>Achievements | Super Star Football Academy</title>
+
+<meta name="description" content="Explore the achievements, awards, tournament victories and milestones of Super Star Football Academy, Minna, Niger State.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--navy:#071426;
+--navy-dark:#040d19;
+--navy-soft:#10243d;
+--gold:#c8a45d;
+--gold-light:#e2c78e;
+--white:#fff;
+--muted:#718096;
+--light:#f5f7fa;
+--border:#e8edf2;
+--green:#167b50;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#fff;
+color:var(--navy);
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+button{
+font:inherit;
+}
+
+.announcement{
+background:var(--gold);
+color:var(--navy-dark);
+text-align:center;
+padding:9px 12px;
+font-size:10px;
+font-weight:800;
+letter-spacing:1.5px;
+}
+
+header{
+position:sticky;
+top:0;
+z-index:1000;
+background:rgba(4,13,25,.97);
+backdrop-filter:blur(15px);
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.navbar{
+max-width:1250px;
+margin:auto;
+height:82px;
+padding:0 25px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.brand{
+display:flex;
+align-items:center;
+gap:12px;
+min-width:0;
+}
+
+.brand img{
+width:49px;
+height:58px;
+object-fit:contain;
+}
+
+.brand-text strong{
+display:block;
+font-family:'Space Grotesk',sans-serif;
+font-size:14px;
+color:#fff;
+letter-spacing:.4px;
+}
+
+.brand-text span{
+display:block;
+font-size:9px;
+color:var(--gold-light);
+letter-spacing:2px;
+margin-top:4px;
+}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:23px;
+}
+
+.nav-links a{
+color:#dce3ec;
+font-size:12px;
+font-weight:600;
+transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+color:var(--gold-light);
+}
+
+.nav-links .contact-link{
+background:var(--gold);
+color:var(--navy-dark);
+padding:12px 18px;
+border-radius:4px;
+}
+
+.menu-btn{
+display:none;
+background:none;
+border:0;
+color:#fff;
+font-size:27px;
+cursor:pointer;
+}
+
+.hero{
+min-height:480px;
+position:relative;
+display:flex;
+align-items:center;
+overflow:hidden;
+background:
+linear-gradient(90deg,rgba(4,13,25,.97),rgba(4,13,25,.76),rgba(4,13,25,.45)),
+url('team.jpg') center/cover no-repeat;
+}
+
+.hero-content{
+width:100%;
+max-width:1250px;
+margin:auto;
+padding:85px 25px;
+position:relative;
+z-index:2;
+}
+
+.eyebrow{
+display:inline-flex;
+align-items:center;
+gap:9px;
+color:var(--gold-light);
+font-size:10px;
+font-weight:800;
+letter-spacing:2.5px;
+text-transform:uppercase;
+margin-bottom:22px;
+}
+
+.eyebrow:before{
+content:"";
+width:27px;
+height:2px;
+background:var(--gold);
+}
+
+.hero h1{
+font-family:'Space Grotesk',sans-serif;
+font-size:clamp(42px,7vw,76px);
+line-height:1.04;
+max-width:760px;
+color:#fff;
+letter-spacing:-2.5px;
+}
+
+.hero h1 span{
+color:var(--gold-light);
+}
+
+.hero p{
+max-width:570px;
+margin-top:22px;
+color:#c5cfdb;
+font-size:14px;
+line-height:1.9;
+}
+
+.hero-actions{
+display:flex;
+gap:13px;
+flex-wrap:wrap;
+margin-top:32px;
+}
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+padding:15px 22px;
+font-size:11px;
+font-weight:800;
+letter-spacing:.5px;
+border-radius:3px;
+transition:.3s;
+}
+
+.btn-gold{
+background:var(--gold);
+color:var(--navy-dark);
+}
+
+.btn-outline{
+border:1px solid rgba(255,255,255,.35);
+color:#fff;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.stats-section{
+background:var(--navy);
+}
+
+.stats{
+max-width:1100px;
+margin:auto;
+padding:32px 25px;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+}
+
+.stat{
+text-align:center;
+padding:10px;
+border-right:1px solid rgba(255,255,255,.12);
+}
+
+.stat:last-child{
+border:0;
+}
+
+.stat strong{
+display:block;
+font-family:'Space Grotesk',sans-serif;
+font-size:32px;
+color:var(--gold-light);
+}
+
+.stat span{
+display:block;
+color:#aab8c9;
+font-size:10px;
+letter-spacing:1.2px;
+text-transform:uppercase;
+margin-top:7px;
+}
+
+.section{
+padding:90px 25px;
+}
+
+.section-inner{
+max-width:1250px;
+margin:auto;
+}
+
+.section-heading{
+display:flex;
+justify-content:space-between;
+align-items:end;
+gap:25px;
+margin-bottom:35px;
+}
+
+.section-label{
+font-size:10px;
+font-weight:800;
+letter-spacing:2px;
+color:#a17c37;
+text-transform:uppercase;
+margin-bottom:13px;
+}
+
+.section-heading h2{
+font-family:'Space Grotesk',sans-serif;
+font-size:clamp(28px,4vw,43px);
+letter-spacing:-1.3px;
+}
+
+.section-heading p{
+max-width:430px;
+color:var(--muted);
+font-size:12px;
+line-height:1.8;
+}
+
+.filters{
+display:flex;
+gap:9px;
+flex-wrap:wrap;
+margin-bottom:30px;
+}
+
+.filter-btn{
+border:1px solid var(--border);
+background:#fff;
+color:#526174;
+padding:11px 17px;
+border-radius:3px;
+font-size:10px;
+font-weight:700;
+cursor:pointer;
+transition:.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active{
+background:var(--navy);
+border-color:var(--navy);
+color:#fff;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
+}
+
+.achievement-card{
+background:#fff;
+border:1px solid var(--border);
+border-radius:5px;
+overflow:hidden;
+transition:.35s;
+animation:fadeUp .6s both;
+}
+
+.achievement-card:hover{
+transform:translateY(-7px);
+box-shadow:0 18px 40px rgba(7,20,38,.10);
+}
+
+.card-image{
+height:255px;
+position:relative;
+background:#edf0f4;
+overflow:hidden;
+cursor:pointer;
+}
+
+.card-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:transform .6s;
+}
+
+.achievement-card:hover .card-image img{
+transform:scale(1.055);
+}
+
+.card-category{
+position:absolute;
+top:15px;
+left:15px;
+background:var(--gold);
+color:var(--navy-dark);
+padding:8px 11px;
+font-size:9px;
+font-weight:800;
+letter-spacing:.8px;
+text-transform:uppercase;
+border-radius:2px;
+}
+
+.view-icon{
+position:absolute;
+right:15px;
+bottom:15px;
+width:37px;
+height:37px;
+border-radius:50%;
+display:grid;
+place-items:center;
+background:rgba(4,13,25,.85);
+color:#fff;
+font-size:17px;
+}
+
+.card-body{
+padding:22px;
+}
+
+.card-date{
+display:flex;
+align-items:center;
+gap:7px;
+font-size:10px;
+font-weight:700;
+color:#a17c37;
+margin-bottom:11px;
+text-transform:uppercase;
+letter-spacing:.6px;
+}
+
+.card-body h3{
+font-family:'Space Grotesk',sans-serif;
+font-size:17px;
+line-height:1.4;
+margin-bottom:10px;
+}
+
+.card-body p{
+color:var(--muted);
+font-size:11px;
+line-height:1.8;
+}
+
+.card-number{
+display:block;
+margin-top:17px;
+padding-top:13px;
+border-top:1px solid var(--border);
+font-size:9px;
+font-weight:800;
+letter-spacing:1px;
+color:#a4afbc;
+text-transform:uppercase;
+}
+
+.empty-state{
+display:none;
+padding:40px;
+text-align:center;
+color:var(--muted);
+font-size:13px;
+}
+
+.highlight{
+background:var(--navy);
+color:#fff;
+padding:75px 25px;
+}
+
+.highlight-inner{
+max-width:1100px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:45px;
+align-items:center;
+}
+
+.highlight-label{
+color:var(--gold-light);
+font-size:10px;
+letter-spacing:2px;
+font-weight:800;
+margin-bottom:15px;
+}
+
+.highlight h2{
+font-family:'Space Grotesk',sans-serif;
+font-size:clamp(29px,4vw,43px);
+line-height:1.15;
+}
+
+.highlight p{
+color:#b5c1d0;
+font-size:12px;
+line-height:1.9;
+margin-top:18px;
+}
+
+.highlight-box{
+border:1px solid rgba(255,255,255,.15);
+padding:30px;
+background:rgba(255,255,255,.035);
+}
+
+.highlight-box strong{
+display:block;
+color:var(--gold-light);
+font-family:'Space Grotesk',sans-serif;
+font-size:22px;
+margin-bottom:12px;
+}
+
+.highlight-box p{
+margin:0;
+}
+
+.cta{
+padding:80px 25px;
+background:var(--light);
+text-align:center;
+}
+
+.cta-inner{
+max-width:700px;
+margin:auto;
+}
+
+.cta h2{
+font-family:'Space Grotesk',sans-serif;
+font-size:clamp(28px,4vw,42px);
+}
+
+.cta p{
+color:var(--muted);
+font-size:13px;
+line-height:1.8;
+margin:16px 0 25px;
+}
+
+footer{
+background:var(--navy-dark);
+color:#fff;
+padding:65px 25px 25px;
+}
+
+.footer-inner{
+max-width:1200px;
+margin:auto;
+display:grid;
+grid-template-columns:1.5fr 1fr 1fr;
+gap:45px;
+}
+
+.footer-brand{
+display:flex;
+align-items:center;
+gap:12px;
+margin-bottom:17px;
+}
+
+.footer-brand img{
+width:48px;
+height:58px;
+object-fit:contain;
+}
+
+.footer-brand strong{
+font-family:'Space Grotesk',sans-serif;
+font-size:14px;
+}
+
+.footer-about p{
+max-width:340px;
+color:#9eacbd;
+font-size:11px;
+line-height:1.9;
+}
+
+.footer-col h4{
+color:var(--gold-light);
+font-size:11px;
+letter-spacing:1.2px;
+text-transform:uppercase;
+margin-bottom:19px;
+}
+
+.footer-col a,
+.footer-col p{
+display:block;
+color:#aebaca;
+font-size:11px;
+line-height:2.2;
+}
+
+.footer-col a:hover{
+color:var(--gold-light);
+}
+
+.footer-bottom{
+max-width:1200px;
+margin:45px auto 0;
+padding-top:20px;
+border-top:1px solid rgba(255,255,255,.1);
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap;
+color:#8291a4;
+font-size:10px;
+}
+
+/* IMAGE VIEWER */
+
+.lightbox{
+position:fixed;
+inset:0;
+z-index:2000;
+background:rgba(2,8,16,.96);
+display:none;
+align-items:center;
+justify-content:center;
+padding:25px;
+}
+
+.lightbox.show{
+display:flex;
+}
+
+.lightbox-content{
+max-width:950px;
+width:100%;
+text-align:center;
+}
+
+.lightbox img{
+max-width:100%;
+max-height:75vh;
+object-fit:contain;
+}
+
+.lightbox-caption{
+color:#fff;
+margin-top:18px;
+font-size:13px;
+}
+
+.lightbox-close{
+position:absolute;
+top:20px;
+right:25px;
+background:none;
+border:0;
+color:#fff;
+font-size:35px;
+cursor:pointer;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:900px){
+.nav-links{
+gap:13px;
+}
+
+.nav-links a{
+font-size:10px;
+}
+
+.gallery{
+grid-template-columns:repeat(2,1fr);
+}
+}
+
+@media(max-width:700px){
+
+.navbar{
+height:72px;
+padding:0 17px;
+}
+
+.brand img{
+width:42px;
+height:51px;
+}
+
+.brand-text strong{
+font-size:12px;
+}
+
+.brand-text span{
+font-size:8px;
+}
+
+.menu-btn{
+display:block;
+}
+
+.nav-links{
+display:none;
+position:absolute;
+top:72px;
+left:0;
+right:0;
+background:var(--navy-dark);
+padding:18px 22px 25px;
+flex-direction:column;
+align-items:stretch;
+gap:0;
+border-top:1px solid rgba(255,255,255,.1);
+}
+
+.nav-links.open{
+display:flex;
+}
+
+.nav-links a{
+padding:13px 0;
+font-size:12px;
+border-bottom:1px solid rgba(255,255,255,.07);
+}
+
+.nav-links .contact-link{
+text-align:center;
+margin-top:13px;
+padding:13px;
+}
+
+.hero{
+min-height:440px;
+}
+
+.hero-content{
+padding:70px 20px;
+}
+
+.hero h1{
+font-size:47px;
+}
+
+.hero p{
+font-size:12px;
+}
+
+.stats{
+padding:23px 10px;
+}
+
+.stat strong{
+font-size:25px;
+}
+
+.stat span{
+font-size:8px;
+letter-spacing:.6px;
+}
+
+.section{
+padding:65px 17px;
+}
+
+.section-heading{
+display:block;
+}
+
+.section-heading p{
+margin-top:13px;
+}
+
+.gallery{
+gap:13px;
+}
+
+.card-image{
+height:190px;
+}
+
+.card-body{
+padding:15px;
+}
+
+.card-body h3{
+font-size:14px;
+}
+
+.card-body p{
+font-size:10px;
+}
+
+.card-category{
+font-size:8px;
+top:9px;
+left:9px;
+padding:7px;
+}
+
+.card-date{
+font-size:8px;
+}
+
+.highlight-inner{
+grid-template-columns:1fr;
+gap:25px;
+}
+
+.highlight{
+padding:60px 20px;
+}
+
+.cta{
+padding:65px 20px;
+}
+
+.footer-inner{
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.footer-about{
+grid-column:1/-1;
+}
+
+.footer-bottom{
+font-size:9px;
+}
+}
+
+@media(max-width:420px){
+.gallery{
+grid-template-columns:1fr;
+}
+
+.card-image{
+height:245px;
+}
+
+.filters{
+gap:7px;
+}
+
+.filter-btn{
+padding:10px 12px;
+font-size:9px;
+}
+
+.footer-inner{
+grid-template-columns:1fr;
+}
+
+.footer-about{
+grid-column:auto;
+}
+}
+
+@media(prefers-reduced-motion:reduce){
+*{
+scroll-behavior:auto!important;
+animation:none!important;
+transition:none!important;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+SUPER STAR FOOTBALL ACADEMY &nbsp; | &nbsp; EST. 2024 · MINNA, NIGER STATE
+</div>
+
+<header>
+<nav class="navbar">
+
+<a href="index.html" class="brand">
+<img src="logo.png" alt="Super Star Football Academy logo">
+<div class="brand-text">
+<strong>SUPER STAR</strong>
+<span>FOOTBALL ACADEMY</span>
+</div>
+</a>
+
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+
+<div class="nav-links" id="navLinks">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="players.html">Players</a>
+<a href="management.html">Management</a>
+<a href="gallery.html">Gallery</a>
+<a href="matches.html">Matches</a>
+<a href="achievements.html" class="active">Achievements</a>
+<a href="contact.html" class="contact-link">Contact Us</a>
+</div>
+
+</nav>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="hero-content">
+
+<div class="eyebrow">Our Journey · Our Accomplishments</div>
+
+<h1>
+Hard Work.<br>
+<span>Recognition.</span><br>
+Achievement.
+</h1>
+
+<p>
+Every trophy tells a story. Every certificate represents dedication.
+Explore the milestones, individual honours and team accomplishments
+that form part of the Super Star Football Academy journey.
+</p>
+
+<div class="hero-actions">
+<a href="#achievements" class="btn btn-gold">Explore Achievements ↗</a>
+<a href="about.html" class="btn btn-outline">Discover Our Academy</a>
+</div>
+
+</div>
+</section>
+
+<section class="stats-section">
+<div class="stats">
+
+<div class="stat">
+<strong>2026</strong>
+<span>Recent Tournament Season</span>
+</div>
+
+<div class="stat">
+<strong>2024</strong>
+<span>Academy Established</span>
+</div>
+
+<div class="stat">
+<strong>Minna</strong>
+<span>Our Home</span>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="achievements">
+<div class="section-inner">
+
+<div class="section-heading">
+<div>
+<div class="section-label">Recognition & Milestones</div>
+<h2>Our Achievements</h2>
+</div>
+
+<p>
+From tournament success to individual recognition,
+we celebrate the effort, discipline and commitment
+behind every achievement.
+</p>
+</div>
+
+<div class="filters">
+<button class="filter-btn active" data-filter="all">All Achievements</button>
+<button class="filter-btn" data-filter="trophy">Trophies</button>
+<button class="filter-btn" data-filter="team">Team Awards</button>
+<button class="filter-btn" data-filter="individual">Individual Awards</button>
+<button class="filter-btn" data-filter="certificate">Certificates</button>
+<button class="filter-btn" data-filter="event">Events & Reports</button>
+</div>
+
+<div class="gallery" id="achievementGallery">
+
+<!-- ACHIEVEMENT 1 -->
+
+<article class="achievement-card" data-category="trophy">
+<div class="card-image">
+<img src="achievement-1.jpg" alt="Best Player of the Tournament trophy" loading="lazy">
+<span class="card-category">Trophy</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">March 2026</div>
+<h3>Best Player of the Tournament</h3>
+<p>A special tournament trophy recognising outstanding individual performance at the Super Star Football Academy Tournament.</p>
+<span class="card-number">Achievement 01</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 2 -->
+
+<article class="achievement-card" data-category="team">
+<div class="card-image">
+<img src="achievement-2.jpg" alt="Tournament winners celebrating with trophies and medals" loading="lazy">
+<span class="card-category">Team Achievement</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">March 2026</div>
+<h3>Tournament Winners</h3>
+<p>A celebration of tournament success, featuring a player holding trophies and wearing a gold medal alongside teammates and officials.</p>
+<span class="card-number">Achievement 02</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 3 -->
+
+<article class="achievement-card" data-category="individual">
+<div class="card-image">
+<img src="achievement-3.jpg" alt="Tournament winner holding a trophy" loading="lazy">
+<span class="card-category">Individual Recognition</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">March 2026</div>
+<h3>Tournament Winner Recognition</h3>
+<p>A memorable moment featuring SSFA players proudly holding a tournament trophy and wearing medals.</p>
+<span class="card-number">Achievement 03</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 4 -->
+
+<article class="achievement-card" data-category="certificate">
+<div class="card-image">
+<img src="achievement-4.jpg" alt="Best Player certificate of achievement" loading="lazy">
+<span class="card-category">Certificate</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">March 2026</div>
+<h3>Best Player</h3>
+<p>Certificate of Achievement recognising outstanding performance, leadership, skill and sportsmanship throughout the tournament.</p>
+<span class="card-number">Achievement 04</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 5 -->
+
+<article class="achievement-card" data-category="certificate">
+<div class="card-image">
+<img src="achievement-5.jpg" alt="Most Disciplined Player certificate" loading="lazy">
+<span class="card-category">Certificate</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">March 2026</div>
+<h3>Most Disciplined Player</h3>
+<p>Recognition of discipline, sportsmanship and commitment throughout the Football Academy Tournament.</p>
+<span class="card-number">Achievement 05</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 6 -->
+
+<article class="achievement-card" data-category="team">
+<div class="card-image">
+<img src="achievement-6.jpg" alt="Super Star Football Academy team" loading="lazy">
+<span class="card-category">Team Recognition</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">2026 Season</div>
+<h3>Super Star Football Academy Team</h3>
+<p>The players, coaches and officials representing the academy during its successful tournament season.</p>
+<span class="card-number">Achievement 06</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 7 -->
+
+<article class="achievement-card" data-category="certificate">
+<div class="card-image">
+<img src="achievement-7.jpg" alt="Best Player certificate clean copy" loading="lazy">
+<span class="card-category">Certificate</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">March 2026</div>
+<h3>Best Player – Certificate Copy</h3>
+<p>Additional clean copy of the Best Player Certificate of Achievement from the academy tournament.</p>
+<span class="card-number">Achievement 07</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 8 -->
+
+<article class="achievement-card" data-category="certificate">
+<div class="card-image">
+<img src="achievement-8.jpg" alt="Highest Goal Scorer certificate" loading="lazy">
+<span class="card-category">Certificate</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">March 2026</div>
+<h3>Highest Goal Scorer</h3>
+<p>Certificate recognising the tournament's highest goal scorer for outstanding attacking performance.</p>
+<span class="card-number">Achievement 08</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 9 -->
+
+
+
+<!-- ACHIEVEMENT 10 -->
+
+<article class="achievement-card" data-category="certificate">
+<div class="card-image">
+<img src="achievement-10.jpg" alt="Most Improved Player certificate" loading="lazy">
+<span class="card-category">Certificate</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">March 2026</div>
+<h3>Most Improved Player</h3>
+<p>Recognition celebrating progress, development and improvement throughout the Football Academy Tournament.</p>
+<span class="card-number">Achievement 9</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 11 -->
+
+<article class="achievement-card" data-category="team">
+<div class="card-image">
+<img src="achievement-11.jpg" alt="Best Academy certificate" loading="lazy">
+<span class="card-category">Academy Award</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">March 2026</div>
+<h3>Best Academy</h3>
+<p>Certificate of Achievement recognising Super Star Football Academy as the Best Academy at the tournament.</p>
+<span class="card-number">Achievement 10</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 12 -->
+
+<article class="achievement-card" data-category="certificate">
+<div class="card-image">
+<img src="achievement-12.jpg" alt="Best Goalkeeper certificate" loading="lazy">
+<span class="card-category">Certificate</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">March 2026</div>
+<h3>Best Goalkeeper</h3>
+<p>Recognition of outstanding goalkeeping performance during the Football Academy Tournament.</p>
+<span class="card-number">Achievement 11</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 13 -->
+
+<article class="achievement-card" data-category="event">
+<div class="card-image">
+<img src="achievement-13.jpg" alt="First edition inter-club competition report" loading="lazy">
+<span class="card-category">Official Report</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">May 10, 2025</div>
+<h3>1st Edition Inter-Club Competition</h3>
+<p>Official report documenting the successful completion of the academy's first edition Inter-Club Competition.</p>
+<span class="card-number">Achievement 12</span>
+</div>
+</article>
+
+<!-- ACHIEVEMENT 14 -->
+
+<article class="achievement-card" data-category="event">
+<div class="card-image">
+<img src="achievement-14.jpg" alt="500 Grassroots Footballers Summit 2026 poster" loading="lazy">
+<span class="card-category">Academy Initiative</span>
+<span class="view-icon">↗</span>
+</div>
+<div class="card-body">
+<div class="card-date">2026</div>
+<h3>500 Grassroots Footballers' Summit</h3>
+<p>An academy initiative focused on educating, empowering and preparing young footballers for future opportunities in the game.</p>
+<span class="card-number">Achievement 13</span>
+</div>
+</article>
+
+</div>
+
+<div class="empty-state" id="emptyState">
+No achievements found in this category.
+</div>
+
+</div>
+</section>
+
+<section class="highlight">
+<div class="highlight-inner">
+
+<div>
+<div class="highlight-label">BEYOND THE TROPHIES</div>
+<h2>Building Footballers. Developing Character. Creating Opportunities.</h2>
+<p>
+At Super Star Football Academy, success is not measured by trophies alone.
+We believe in developing disciplined, confident and talented young footballers
+through training, teamwork and continuous improvement.
+</p>
+</div>
+
+<div class="highlight-box">
+<strong>Our Philosophy</strong>
+<p>
+Every player has potential. With the right guidance, discipline and commitment,
+that potential can become something remarkable. Our journey continues with
+every training session, every match and every new opportunity.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="cta">
+<div class="cta-inner">
+<div class="section-label">BE PART OF THE JOURNEY</div>
+<h2>Your Football Journey Starts Here.</h2>
+<p>
+Join Super Star Football Academy and become part of an environment
+where young players are encouraged to learn, develop and excel.
+</p>
+<a href="contact.html" class="btn btn-gold">Join Our Academy ↗</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+
+<div class="footer-inner">
+
+<div class="footer-about">
+<div class="footer-brand">
+<img src="logo.png" alt="SSFA logo">
+<strong>SUPER STAR FOOTBALL ACADEMY</strong>
+</div>
+
+<p>
+Developing young football talent through discipline,
+teamwork and dedication. Building the next generation
+of footballers from Minna, Niger State.
+</p>
+</div>
+
+<div class="footer-col">
+<h4>Explore</h4>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="players.html">Our Players</a>
+<a href="management.html">Management</a>
+<a href="gallery.html">Gallery</a>
+<a href="matches.html">Matches</a>
+<a href="achievements.html">Achievements</a>
+</div>
+
+<div class="footer-col">
+<h4>Contact</h4>
+<p>No. 9, London Street, Area 2, Minna, Niger State, Nigeria.</p>
+<a href="tel:+2348037020399">0803 702 0399</a>
+<a href="https://wa.me/2348037020399" target="_blank">WhatsApp Us ↗</a>
+<a href="https://www.tiktok.com/@superstarfootballacademy" target="_blank">TikTok ↗</a>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<span>© <span id="year"></span> Super Star Football Academy. All rights reserved.</span>
+<span>DEVELOP · DISCIPLINE · EXCEL</span>
+</div>
+
+</footer>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+<button class="lightbox-close" id="closeLightbox" aria-label="Close image">×</button>
+<div class="lightbox-content">
+<img src="" id="lightboxImage" alt="Achievement preview">
+<div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+</div>
+
+<script>
+'use strict';
+
+/* MOBILE NAVIGATION */
+
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click',()=>{
+navLinks.classList.toggle('open');
+menuBtn.textContent = navLinks.classList.contains('open') ? '×' : '☰';
+});
+
+document.querySelectorAll('.nav-links a').forEach(link=>{
+link.addEventListener('click',()=>{
+navLinks.classList.remove('open');
+menuBtn.textContent='☰';
+});
+});
+
+/* FOOTER YEAR */
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ACHIEVEMENT FILTERS */
+
+const filterButtons = document.querySelectorAll('.filter-btn');
+const achievementCards = document.querySelectorAll('.achievement-card');
+const emptyState = document.getElementById('emptyState');
+
+filterButtons.forEach(button=>{
+
+button.addEventListener('click',()=>{
+
+filterButtons.forEach(item=>item.classList.remove('active'));
+button.classList.add('active');
+
+const filter = button.dataset.filter;
+let visibleCount = 0;
+
+achievementCards.forEach(card=>{
+
+const matches = filter === 'all' || card.dataset.category === filter;
+
+card.style.display = matches ? '' : 'none';
+
+if(matches) visibleCount++;
+
+});
+
+emptyState.style.display = visibleCount ? 'none' : 'block';
+
+});
+
+});
+
+/* IMAGE LIGHTBOX */
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImage = document.getElementById('lightboxImage');
+const lightboxCaption = document.getElementById('lightboxCaption');
+
+document.querySelectorAll('.card-image').forEach(container=>{
+
+container.addEventListener('click',()=>{
+
+const image = container.querySelector('img');
+const title = container.parentElement.querySelector('h3').textContent;
+
+lightboxImage.src = image.src;
+lightboxImage.alt = image.alt;
+lightboxCaption.textContent = title;
+
+lightbox.classList.add('show');
+document.body.style.overflow='hidden';
+
+});
+
+});
+
+function closeLightbox(){
+
+lightbox.classList.remove('show');
+document.body.style.overflow='';
+
+}
+
+document.getElementById('closeLightbox').addEventListener('click',closeLightbox);
+
+lightbox.addEventListener('click',event=>{
+if(event.target===lightbox) closeLightbox();
+});
+
+document.addEventListener('keydown',event=>{
+if(event.key==='Escape') closeLightbox();
+});
+
+</script>
+
+</body>
+</html>

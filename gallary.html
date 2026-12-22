@@ -1,0 +1,1527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+
+<title>Gallery | Super Star Football Academy</title>
+
+<meta name="description" content="Explore moments from Super Star Football Academy — our players, teams, training sessions and football activities in Minna, Niger State.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--navy:#071426;
+--navy-deep:#040d19;
+--navy-soft:#10243d;
+--gold:#c8a45d;
+--gold-light:#e2c78e;
+--white:#fff;
+--soft:#f6f8fa;
+--muted:#778397;
+--text:#172338;
+--border:#e7ebf0;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter',sans-serif;
+color:var(--text);
+background:#fff;
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+button{
+font-family:inherit;
+}
+
+img,video{
+max-width:100%;
+display:block;
+}
+
+.container{
+width:min(1200px,92%);
+margin:auto;
+}
+
+/* TOP BAR */
+
+.top-strip{
+background:var(--navy-deep);
+color:#cbd3df;
+padding:9px 0;
+font-size:11px;
+letter-spacing:.5px;
+}
+
+.top-strip .container{
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap;
+}
+
+/* HEADER */
+
+header{
+position:sticky;
+top:0;
+z-index:1000;
+background:#fff;
+border-bottom:1px solid var(--border);
+}
+
+.navbar{
+min-height:82px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:25px;
+}
+
+.brand{
+display:flex;
+align-items:center;
+gap:12px;
+flex-shrink:0;
+}
+
+.brand img{
+width:49px;
+height:57px;
+object-fit:contain;
+}
+
+.brand-text strong{
+display:block;
+font-family:'Space Grotesk',sans-serif;
+font-size:15px;
+font-weight:700;
+color:var(--navy);
+letter-spacing:.2px;
+}
+
+.brand-text span{
+display:block;
+font-size:9px;
+color:var(--gold);
+font-weight:700;
+letter-spacing:2px;
+margin-top:4px;
+}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:24px;
+}
+
+.nav-links a{
+font-size:12px;
+font-weight:600;
+color:#536075;
+transition:.25s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+color:var(--gold);
+}
+
+.nav-links .contact-link{
+background:var(--navy);
+color:#fff;
+padding:13px 19px;
+border-radius:4px;
+}
+
+.nav-links .contact-link:hover{
+background:var(--gold);
+color:var(--navy);
+}
+
+.menu-btn{
+display:none;
+border:0;
+background:none;
+font-size:27px;
+color:var(--navy);
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+position:relative;
+min-height:470px;
+background:
+linear-gradient(90deg,rgba(4,13,25,.96),rgba(4,13,25,.72),rgba(4,13,25,.38)),
+url('team.jpg') center 40%/cover;
+display:flex;
+align-items:center;
+overflow:hidden;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+width:380px;
+height:380px;
+border:1px solid rgba(200,164,93,.25);
+border-radius:50%;
+right:-100px;
+top:50%;
+transform:translateY(-50%);
+box-shadow:0 0 0 45px rgba(200,164,93,.04),
+0 0 0 90px rgba(200,164,93,.03);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:720px;
+padding:85px 0;
+}
+
+.eyebrow{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:11px;
+font-weight:800;
+letter-spacing:3px;
+text-transform:uppercase;
+color:var(--gold-light);
+margin-bottom:23px;
+}
+
+.eyebrow::before{
+content:"";
+width:35px;
+height:2px;
+background:var(--gold);
+}
+
+.hero h1{
+font-family:'Space Grotesk',sans-serif;
+font-size:clamp(42px,7vw,76px);
+line-height:1.03;
+letter-spacing:-2.5px;
+color:#fff;
+margin-bottom:22px;
+}
+
+.hero h1 span{
+color:var(--gold-light);
+}
+
+.hero p{
+max-width:510px;
+font-size:14px;
+line-height:1.9;
+color:#d0d7e1;
+}
+
+.hero-bottom{
+display:flex;
+align-items:center;
+gap:12px;
+margin-top:33px;
+}
+
+.hero-line{
+width:55px;
+height:2px;
+background:var(--gold);
+}
+
+.hero-bottom span{
+font-size:10px;
+font-weight:700;
+letter-spacing:2px;
+color:#fff;
+text-transform:uppercase;
+}
+
+/* INTRO */
+
+.intro{
+padding:75px 0 30px;
+}
+
+.section-label{
+font-size:10px;
+font-weight:800;
+letter-spacing:2.5px;
+text-transform:uppercase;
+color:var(--gold);
+margin-bottom:15px;
+}
+
+.intro-row{
+display:flex;
+justify-content:space-between;
+align-items:flex-end;
+gap:30px;
+}
+
+.intro h2{
+font-family:'Space Grotesk',sans-serif;
+font-size:clamp(28px,4vw,43px);
+line-height:1.15;
+color:var(--navy);
+letter-spacing:-1.2px;
+max-width:560px;
+}
+
+.intro p{
+font-size:13px;
+line-height:1.8;
+color:var(--muted);
+max-width:350px;
+}
+
+/* FILTERS */
+
+.gallery-section{
+padding:35px 0 100px;
+}
+
+.filter-bar{
+display:flex;
+align-items:center;
+gap:9px;
+flex-wrap:wrap;
+margin-bottom:35px;
+}
+
+.filter-btn{
+border:1px solid var(--border);
+background:#fff;
+color:#697589;
+padding:11px 19px;
+border-radius:3px;
+font-size:11px;
+font-weight:700;
+cursor:pointer;
+transition:.25s;
+}
+
+.filter-btn:hover,
+.filter-btn.active{
+background:var(--navy);
+border-color:var(--navy);
+color:#fff;
+}
+
+/* GALLERY GRID */
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(12,1fr);
+grid-auto-rows:85px;
+gap:15px;
+}
+
+.gallery-item{
+position:relative;
+overflow:hidden;
+border-radius:5px;
+background:#eef1f4;
+cursor:pointer;
+grid-column:span 4;
+grid-row:span 3;
+isolation:isolate;
+}
+
+.gallery-item.wide{
+grid-column:span 8;
+grid-row:span 4;
+}
+
+.gallery-item.tall{
+grid-column:span 4;
+grid-row:span 5;
+}
+
+.gallery-item.small{
+grid-column:span 4;
+grid-row:span 3;
+}
+
+.gallery-item img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:transform .65s cubic-bezier(.2,.7,.2,1);
+}
+
+.gallery-item::after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(0deg,rgba(4,13,25,.45),transparent 45%);
+opacity:.5;
+transition:.3s;
+pointer-events:none;
+}
+
+.gallery-item:hover img{
+transform:scale(1.07);
+}
+
+.gallery-item:hover::after{
+opacity:1;
+}
+
+.gallery-item.hidden{
+display:none;
+}
+
+.gallery-item .view-icon{
+position:absolute;
+right:17px;
+bottom:16px;
+z-index:2;
+width:36px;
+height:36px;
+border:1px solid rgba(255,255,255,.6);
+border-radius:50%;
+display:grid;
+place-items:center;
+color:#fff;
+font-size:17px;
+opacity:0;
+transform:translateY(8px);
+transition:.3s;
+}
+
+.gallery-item:hover .view-icon{
+opacity:1;
+transform:translateY(0);
+}
+
+/* VIDEOS */
+
+.video-section{
+background:var(--soft);
+padding:90px 0;
+}
+
+.video-heading{
+display:flex;
+justify-content:space-between;
+align-items:flex-end;
+gap:25px;
+margin-bottom:38px;
+}
+
+.video-heading h2{
+font-family:'Space Grotesk',sans-serif;
+font-size:clamp(30px,4vw,43px);
+color:var(--navy);
+letter-spacing:-1px;
+}
+
+.video-heading p{
+font-size:12px;
+color:var(--muted);
+line-height:1.8;
+max-width:330px;
+}
+
+.video-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:22px;
+}
+
+.video-card{
+background:#fff;
+border:1px solid var(--border);
+border-radius:6px;
+overflow:hidden;
+}
+
+.video-card video{
+width:100%;
+aspect-ratio:16/9;
+object-fit:cover;
+background:#000;
+}
+
+.video-card-info{
+padding:19px 20px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:15px;
+}
+
+.video-card-info span{
+font-family:'Space Grotesk',sans-serif;
+font-size:14px;
+font-weight:700;
+color:var(--navy);
+}
+
+.video-tag{
+font-size:9px;
+font-weight:800;
+letter-spacing:1px;
+text-transform:uppercase;
+color:var(--gold);
+}
+
+/* CTA */
+
+.gallery-cta{
+background:var(--navy);
+padding:70px 0;
+position:relative;
+overflow:hidden;
+}
+
+.gallery-cta::after{
+content:"SSFA";
+position:absolute;
+right:3%;
+top:50%;
+transform:translateY(-50%);
+font-family:'Space Grotesk',sans-serif;
+font-weight:700;
+font-size:clamp(90px,18vw,220px);
+color:rgba(255,255,255,.035);
+pointer-events:none;
+}
+
+.cta-inner{
+position:relative;
+z-index:2;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:25px;
+}
+
+.cta-inner h2{
+font-family:'Space Grotesk',sans-serif;
+font-size:clamp(25px,4vw,38px);
+color:#fff;
+margin-bottom:12px;
+}
+
+.cta-inner p{
+font-size:12px;
+line-height:1.8;
+color:#aeb9c8;
+max-width:500px;
+}
+
+.cta-btn{
+display:inline-block;
+background:var(--gold);
+color:var(--navy);
+font-size:11px;
+font-weight:800;
+letter-spacing:.7px;
+padding:16px 24px;
+border-radius:3px;
+white-space:nowrap;
+transition:.25s;
+}
+
+.cta-btn:hover{
+background:#fff;
+}
+
+/* FOOTER */
+
+footer{
+background:var(--navy-deep);
+color:#fff;
+padding:65px 0 25px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:1.5fr 1fr 1fr;
+gap:45px;
+padding-bottom:45px;
+}
+
+.footer-brand{
+display:flex;
+align-items:center;
+gap:12px;
+margin-bottom:19px;
+}
+
+.footer-brand img{
+width:48px;
+height:56px;
+object-fit:contain;
+}
+
+.footer-brand strong{
+font-family:'Space Grotesk',sans-serif;
+font-size:14px;
+}
+
+.footer-brand span{
+display:block;
+font-size:9px;
+letter-spacing:2px;
+color:var(--gold);
+margin-top:4px;
+}
+
+.footer-about p{
+font-size:12px;
+line-height:1.9;
+color:#9caabd;
+max-width:320px;
+}
+
+.footer-column h3{
+font-size:11px;
+letter-spacing:1.5px;
+text-transform:uppercase;
+color:var(--gold);
+margin-bottom:22px;
+}
+
+.footer-column a,
+.footer-column p{
+display:block;
+font-size:12px;
+color:#aab5c4;
+margin-bottom:14px;
+line-height:1.7;
+}
+
+.footer-column a:hover{
+color:var(--gold);
+}
+
+.footer-bottom{
+border-top:1px solid rgba(255,255,255,.1);
+padding-top:22px;
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap;
+font-size:10px;
+color:#78869a;
+}
+
+/* LIGHTBOX */
+
+.lightbox{
+position:fixed;
+inset:0;
+z-index:2000;
+background:rgba(2,8,16,.96);
+display:none;
+align-items:center;
+justify-content:center;
+padding:55px 20px;
+}
+
+.lightbox.open{
+display:flex;
+}
+
+.lightbox img{
+max-width:100%;
+max-height:85vh;
+object-fit:contain;
+border-radius:3px;
+}
+
+.lightbox-close{
+position:absolute;
+top:20px;
+right:25px;
+width:42px;
+height:42px;
+border:1px solid rgba(255,255,255,.35);
+background:transparent;
+color:#fff;
+font-size:25px;
+border-radius:50%;
+cursor:pointer;
+}
+
+.lightbox-prev,
+.lightbox-next{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+width:43px;
+height:43px;
+border:1px solid rgba(255,255,255,.35);
+background:rgba(255,255,255,.08);
+color:#fff;
+font-size:23px;
+border-radius:50%;
+cursor:pointer;
+}
+
+.lightbox-prev{left:20px}
+.lightbox-next{right:20px}
+
+.lightbox-count{
+position:absolute;
+bottom:18px;
+color:#fff;
+font-size:11px;
+letter-spacing:2px;
+}
+
+/* ANIMATION */
+
+.reveal{
+opacity:0;
+transform:translateY(22px);
+transition:opacity .7s ease,transform .7s ease;
+}
+
+.reveal.visible{
+opacity:1;
+transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.nav-links{
+gap:13px;
+}
+
+.nav-links a{
+font-size:10px;
+}
+
+.gallery-grid{
+grid-auto-rows:70px;
+gap:11px;
+}
+
+.footer-grid{
+gap:25px;
+}
+
+}
+
+@media(max-width:700px){
+
+.top-strip .container{
+justify-content:center;
+text-align:center;
+}
+
+.navbar{
+min-height:72px;
+}
+
+.brand img{
+width:42px;
+height:49px;
+}
+
+.brand-text strong{
+font-size:13px;
+}
+
+.menu-btn{
+display:block;
+}
+
+.nav-links{
+position:absolute;
+top:72px;
+left:0;
+right:0;
+background:#fff;
+border-bottom:1px solid var(--border);
+padding:12px 5% 22px;
+display:none;
+flex-direction:column;
+align-items:stretch;
+gap:0;
+box-shadow:0 12px 20px rgba(0,0,0,.06);
+}
+
+.nav-links.open{
+display:flex;
+}
+
+.nav-links a{
+font-size:12px;
+padding:13px 5px;
+border-bottom:1px solid #f0f2f5;
+}
+
+.nav-links .contact-link{
+margin-top:12px;
+text-align:center;
+}
+
+.hero{
+min-height:420px;
+}
+
+.hero-content{
+padding:70px 0;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.intro{
+padding:60px 0 25px;
+}
+
+.intro-row{
+display:block;
+}
+
+.intro p{
+margin-top:17px;
+}
+
+.gallery-section{
+padding:25px 0 70px;
+}
+
+.filter-bar{
+gap:7px;
+margin-bottom:25px;
+}
+
+.filter-btn{
+padding:10px 13px;
+font-size:10px;
+}
+
+.gallery-grid{
+grid-template-columns:repeat(6,1fr);
+grid-auto-rows:65px;
+gap:9px;
+}
+
+.gallery-item{
+grid-column:span 3;
+grid-row:span 3;
+}
+
+.gallery-item.wide{
+grid-column:span 6;
+grid-row:span 3;
+}
+
+.gallery-item.tall{
+grid-column:span 3;
+grid-row:span 4;
+}
+
+.gallery-item.small{
+grid-column:span 3;
+grid-row:span 3;
+}
+
+.video-section{
+padding:65px 0;
+}
+
+.video-heading{
+display:block;
+}
+
+.video-heading p{
+margin-top:15px;
+}
+
+.video-grid{
+grid-template-columns:1fr;
+gap:16px;
+}
+
+.video-card-info{
+padding:15px;
+}
+
+.cta-inner{
+display:block;
+}
+
+.cta-btn{
+display:inline-block;
+margin-top:24px;
+}
+
+.footer-grid{
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.footer-about{
+grid-column:1/-1;
+}
+
+}
+
+@media(max-width:400px){
+
+.hero h1{
+font-size:41px;
+}
+
+.gallery-grid{
+grid-auto-rows:55px;
+gap:7px;
+}
+
+.filter-btn{
+padding:9px 10px;
+font-size:9px;
+}
+
+.footer-grid{
+grid-template-columns:1fr;
+}
+
+.footer-about{
+grid-column:auto;
+}
+
+.lightbox-prev{left:8px}
+.lightbox-next{right:8px}
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+*{
+scroll-behavior:auto!important;
+transition:none!important;
+animation:none!important;
+}
+
+.reveal{
+opacity:1;
+transform:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-strip">
+<div class="container">
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+  <span>EST. 2024</span>
+  &nbsp; · &nbsp; MINNA, NIGER STATE, NIGERIA
+</div>
+</div>
+</div>
+
+<header>
+<div class="container navbar">
+
+<a href="index.html" class="brand">
+<img src="logo.png" alt="SSFA Logo">
+<div class="brand-text">
+<strong>SUPER STAR</strong>
+<span>FOOTBALL ACADEMY</span>
+</div>
+</a>
+
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+<nav class="nav-links" id="navLinks">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="players.html">Players</a>
+<a href="management.html">Management</a>
+<a href="gallery.html" class="active">Gallery</a>
+<a href="matches.html">Matches</a>
+<a href="achievements.html">Achievements</a>
+<a href="contact.html" class="contact-link">Contact Us</a>
+</nav>
+
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="container">
+<div class="hero-content reveal">
+
+<div class="eyebrow">Our Moments</div>
+
+<h1>More Than<br>Just <span>Football.</span></h1>
+
+<p>
+Every photograph tells a story of dedication, teamwork, growth and the passion that drives our young footballers forward.
+</p>
+
+<div class="hero-bottom">
+<div class="hero-line"></div>
+<span>Super Star Football Academy</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- INTRO -->
+
+<section class="intro">
+<div class="container reveal">
+
+<div class="section-label">Inside SSFA</div>
+
+<div class="intro-row">
+
+<h2>Memories Made.<br>Dreams in Motion.</h2>
+
+<p>
+A closer look at life at the academy — from training and teamwork to special moments on and off the pitch.
+</p>
+
+</div>
+</div>
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section class="gallery-section">
+<div class="container">
+
+<div class="filter-bar reveal">
+
+<button class="filter-btn active" data-filter="all">All Moments</button>
+<button class="filter-btn" data-filter="teams">Teams</button>
+<button class="filter-btn" data-filter="training">Training</button>
+<button class="filter-btn" data-filter="players">Players</button>
+<button class="filter-btn" data-filter="videos">Videos</button>
+
+</div>
+
+<div class="gallery-grid" id="galleryGrid">
+
+<!-- TEAM PHOTOS -->
+
+<div class="gallery-item wide" data-category="teams">
+<img src="team.jpg" alt="Super Star Football Academy team">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item tall" data-category="teams">
+<img src="u13-team.jpg" alt="Under 13 team">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item small" data-category="teams">
+<img src="u15-team.jpg" alt="Under 15 team">
+<span class="view-icon">↗</span>
+</div>
+
+<!-- TRAINING -->
+
+<div class="gallery-item small" data-category="training">
+<img src="training-1.jpg" alt="Academy training session">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item tall" data-category="training">
+<img src="dauda-training-1.jpg" alt="Football training">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item small" data-category="training">
+<img src="dauda-training-2.jpg" alt="Player training session">
+<span class="view-icon">↗</span>
+</div>
+
+<!-- PLAYERS -->
+
+<div class="gallery-item wide" data-category="players">
+<img src="about-player.jpg" alt="Academy player">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item small" data-category="players">
+<img src="dauda-umar.jpg" alt="Dauda Umar">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item small" data-category="players">
+<img src="dauda-celebration.jpg" alt="Player celebration">
+<span class="view-icon">↗</span>
+</div>
+
+<!-- TROPHIES -->
+
+<div class="gallery-item small" data-category="teams">
+<img src="trophy-1.jpg" alt="Academy trophy">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item small" data-category="teams">
+<img src="trophy-2.jpg" alt="Academy trophy">
+<span class="view-icon">↗</span>
+</div>
+
+<!-- ADDITIONAL PHOTOS: gallery-1.jpeg TO gallery-12.jpeg -->
+
+<div class="gallery-item small optional-image" data-category="all">
+<img src="gallery-1.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item tall optional-image" data-category="all">
+<img src="gallery-2.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item small optional-image" data-category="all">
+<img src="gallery-3.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item wide optional-image" data-category="all">
+<img src="gallery-4.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item small optional-image" data-category="all">
+<img src="gallery-5.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item tall optional-image" data-category="all">
+<img src="gallery-6.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item small optional-image" data-category="all">
+<img src="gallery-7.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item wide optional-image" data-category="all">
+<img src="gallery-8.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item small optional-image" data-category="all">
+<img src="gallery-9.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item small optional-image" data-category="all">
+<img src="gallery-10.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item tall optional-image" data-category="all">
+<img src="gallery-11.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+<div class="gallery-item wide optional-image" data-category="all">
+<img src="gallery-12.jpeg" alt="Academy gallery photograph">
+<span class="view-icon">↗</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- VIDEOS -->
+
+<section class="video-section" id="videos">
+<div class="container">
+
+<div class="video-heading reveal">
+
+<div>
+<div class="section-label">Watch & Experience</div>
+<h2>Beyond the Pictures.</h2>
+</div>
+
+<p>
+Experience the movement, energy and passion of our academy through video.
+</p>
+
+</div>
+
+<div class="video-grid">
+
+<div class="video-card reveal">
+<video controls playsinline preload="metadata" poster="dauda-video-cover.jpg">
+<source src="training-environment.mp4" type="video/mp4">
+Your browser does not support video playback.
+</video>
+<div class="video-card-info">
+<span>Academy Training Environment</span>
+<div class="video-tag">Training</div>
+</div>
+</div>
+
+<div class="video-card reveal">
+<video controls playsinline preload="metadata">
+<source src="dauda-umar.mp4" type="video/mp4">
+Your browser does not support video playback.
+</video>
+<div class="video-card-info">
+<span>Dauda Umar's Football Journey</span>
+<div class="video-tag">Player Story</div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+
+<section class="gallery-cta">
+<div class="container">
+
+<div class="cta-inner">
+
+<div>
+<h2>Be Part of Our Story.</h2>
+<p>
+Every great football journey begins somewhere. Take the first step and become part of the Super Star Football Academy family.
+</p>
+</div>
+
+<a href="contact.html" class="cta-btn">JOIN THE ACADEMY →</a>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<div class="footer-grid">
+
+<div class="footer-about">
+
+<div class="footer-brand">
+<img src="logo.png" alt="SSFA Logo">
+<div>
+<strong>SUPER STAR</strong>
+<span>FOOTBALL ACADEMY</span>
+</div>
+</div>
+
+<p>
+Developing talent. Building futures. Creating opportunities for young footballers through discipline, teamwork and quality grassroots football development.
+</p>
+
+</div>
+
+<div class="footer-column">
+<h3>Explore</h3>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="players.html">Our Players</a>
+<a href="management.html">Management</a>
+<a href="gallery.html">Gallery</a>
+<a href="matches.html">Matches</a>
+<a href="achievements.html">Achievements</a>
+</div>
+
+<div class="footer-column">
+<h3>Contact</h3>
+<p>Minna, Niger State, Nigeria</p>
+<p>No. 9, London Street, Area 2</p>
+<a href="tel:08037020399">08037020399</a>
+<a href="contact.html">Contact the Academy →</a>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<span>© <span id="year"></span> Super Star Football Academy. All rights reserved.</span>
+<span>Developing Talent. Building Futures.</span>
+</div>
+
+</div>
+</footer>
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer">
+
+<button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+
+<button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+
+<img src="" alt="Expanded gallery image" id="lightboxImage">
+
+<button class="lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+
+<div class="lightbox-count" id="lightboxCount"></div>
+
+</div>
+
+<script>
+
+/* MOBILE NAVIGATION */
+
+const menuBtn=document.getElementById('menuBtn');
+const navLinks=document.getElementById('navLinks');
+
+menuBtn.addEventListener('click',()=>{
+const open=navLinks.classList.toggle('open');
+menuBtn.setAttribute('aria-expanded',open);
+menuBtn.textContent=open?'×':'☰';
+});
+
+navLinks.querySelectorAll('a').forEach(link=>{
+link.addEventListener('click',()=>{
+navLinks.classList.remove('open');
+menuBtn.setAttribute('aria-expanded','false');
+menuBtn.textContent='☰';
+});
+});
+
+/* AUTOMATICALLY HIDE MISSING IMAGES */
+
+document.querySelectorAll('.gallery-item img').forEach(img=>{
+
+function hideMissing(){
+const item=img.closest('.gallery-item');
+item.remove();
+}
+
+img.addEventListener('error',hideMissing);
+
+if(img.complete && img.naturalWidth===0){
+hideMissing();
+}
+
+});
+
+/* FILTERS */
+
+const filterButtons=document.querySelectorAll('.filter-btn');
+
+filterButtons.forEach(button=>{
+
+button.addEventListener('click',()=>{
+
+filterButtons.forEach(btn=>btn.classList.remove('active'));
+button.classList.add('active');
+
+const filter=button.dataset.filter;
+
+if(filter==='videos'){
+document.getElementById('videos').scrollIntoView({behavior:'smooth'});
+return;
+}
+
+document.querySelectorAll('.gallery-item').forEach(item=>{
+
+const category=item.dataset.category;
+
+if(filter==='all' || category===filter || category==='all'){
+item.classList.remove('hidden');
+}else{
+item.classList.add('hidden');
+}
+
+});
+
+});
+
+});
+
+/* LIGHTBOX */
+
+const lightbox=document.getElementById('lightbox');
+const lightboxImage=document.getElementById('lightboxImage');
+const lightboxCount=document.getElementById('lightboxCount');
+
+const closeBtn=document.getElementById('lightboxClose');
+const prevBtn=document.getElementById('lightboxPrev');
+const nextBtn=document.getElementById('lightboxNext');
+
+let currentIndex=0;
+let currentImages=[];
+
+function refreshImages(){
+
+currentImages=Array.from(
+document.querySelectorAll('.gallery-item:not(.hidden) img')
+).filter(img=>img.naturalWidth>0);
+
+}
+
+function openLightbox(index){
+
+refreshImages();
+
+if(!currentImages.length)return;
+
+currentIndex=index;
+showImage();
+
+lightbox.classList.add('open');
+document.body.style.overflow='hidden';
+
+closeBtn.focus();
+
+}
+
+function showImage(){
+
+const img=currentImages[currentIndex];
+
+lightboxImage.src=img.src;
+lightboxImage.alt=img.alt;
+
+lightboxCount.textContent=
+(currentIndex+1)+' / '+currentImages.length;
+
+}
+
+function closeLightbox(){
+
+lightbox.classList.remove('open');
+document.body.style.overflow='';
+lightboxImage.src='';
+
+}
+
+function nextImage(){
+
+currentIndex=(currentIndex+1)%currentImages.length;
+showImage();
+
+}
+
+function previousImage(){
+
+currentIndex=(currentIndex-1+currentImages.length)%currentImages.length;
+showImage();
+
+}
+
+document.getElementById('galleryGrid').addEventListener('click',e=>{
+
+const item=e.target.closest('.gallery-item');
+
+if(!item || item.classList.contains('hidden'))return;
+
+const img=item.querySelector('img');
+
+refreshImages();
+
+const index=currentImages.indexOf(img);
+
+if(index!==-1){
+openLightbox(index);
+}
+
+});
+
+closeBtn.addEventListener('click',closeLightbox);
+nextBtn.addEventListener('click',nextImage);
+prevBtn.addEventListener('click',previousImage);
+
+lightbox.addEventListener('click',e=>{
+if(e.target===lightbox)closeLightbox();
+});
+
+document.addEventListener('keydown',e=>{
+
+if(!lightbox.classList.contains('open'))return;
+
+if(e.key==='Escape')closeLightbox();
+if(e.key==='ArrowRight')nextImage();
+if(e.key==='ArrowLeft')previousImage();
+
+});
+
+/* SWIPE SUPPORT ON MOBILE */
+
+let touchStartX=0;
+
+lightbox.addEventListener('touchstart',e=>{
+touchStartX=e.changedTouches[0].screenX;
+},{passive:true});
+
+lightbox.addEventListener('touchend',e=>{
+
+const difference=e.changedTouches[0].screenX-touchStartX;
+
+if(Math.abs(difference)<50)return;
+
+if(difference<0)nextImage();
+else previousImage();
+
+},{passive:true});
+
+/* REVEAL ANIMATION */
+
+const observer=new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+entry.target.classList.add('visible');
+observer.unobserve(entry.target);
+}
+
+});
+
+},{threshold:.08});
+
+document.querySelectorAll('.reveal').forEach(el=>{
+observer.observe(el);
+});
+
+/* YEAR */
+
+document.getElementById('year').textContent=new Date().getFullYear();
+
+</script>
+
+</body>
+</html>

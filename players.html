@@ -35,9 +35,7 @@
   box-sizing:border-box;
 }
 
-html{
-  scroll-behavior:smooth;
-}
+html{scroll-behavior:smooth}
 
 body{
   font-family:var(--body);
@@ -46,26 +44,13 @@ body{
   overflow-x:hidden;
 }
 
-a{
-  text-decoration:none;
-  color:inherit;
-}
-
-button,input{
-  font:inherit;
-}
-
-button{
-  cursor:pointer;
-}
-
-img{
-  display:block;
-  max-width:100%;
-}
+a{text-decoration:none;color:inherit}
+button,input{font:inherit}
+button{cursor:pointer}
+img{display:block;max-width:100%}
 
 .container{
-  width:min(1200px, calc(100% - 40px));
+  width:min(1200px,calc(100% - 40px));
   margin:auto;
 }
 
@@ -76,14 +61,12 @@ img{
   color:#fff;
   text-align:center;
   padding:10px 15px;
-  font-size:11px;
-  font-weight:600;
-  letter-spacing:1.2px;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:1.5px;
 }
 
-.announcement span{
-  color:var(--gold-light);
-}
+.announcement span{color:var(--gold-light)}
 
 /* HEADER */
 
@@ -139,7 +122,7 @@ header{
 .nav-links{
   display:flex;
   align-items:center;
-  gap:29px;
+  gap:25px;
 }
 
 .nav-links a{
@@ -150,13 +133,9 @@ header{
 }
 
 .nav-links a:hover,
-.nav-links a.active{
-  color:var(--navy);
-}
+.nav-links a.active{color:var(--navy)}
 
-.nav-links a.active{
-  position:relative;
-}
+.nav-links a.active{position:relative}
 
 .nav-links a.active:after{
   content:"";
@@ -255,9 +234,7 @@ header{
   max-width:750px;
 }
 
-.hero h1 span{
-  color:var(--gold-light);
-}
+.hero h1 span{color:var(--gold-light)}
 
 .hero p{
   margin-top:23px;
@@ -289,9 +266,7 @@ header{
 
 /* SECTION INTRO */
 
-.section{
-  padding:85px 0;
-}
+.section{padding:85px 0}
 
 .section-heading{
   display:flex;
@@ -327,9 +302,7 @@ header{
 
 /* PLAYER DIRECTORY */
 
-.players-section{
-  background:#fff;
-}
+.players-section{background:#fff}
 
 .squad-toolbar{
   display:flex;
@@ -425,8 +398,6 @@ header{
   gap:20px;
 }
 
-/* PLAYER CARD */
-
 .player-card{
   height:380px;
   min-width:0;
@@ -459,9 +430,7 @@ header{
   transition:transform .55s ease;
 }
 
-.player-card:hover .player-photo img{
-  transform:scale(1.045);
-}
+.player-card:hover .player-photo img{transform:scale(1.045)}
 
 .photo-fallback{
   position:absolute;
@@ -470,8 +439,7 @@ header{
   align-items:center;
   justify-content:center;
   flex-direction:column;
-  background:
-    linear-gradient(145deg,#e9edf2,#dce3eb);
+  background:linear-gradient(145deg,#e9edf2,#dce3eb);
   color:#8290a2;
 }
 
@@ -595,10 +563,7 @@ header{
   top:-230px;
 }
 
-.feature-inner{
-  position:relative;
-  z-index:1;
-}
+.feature-inner{position:relative;z-index:1}
 
 .feature-topline{
   display:flex;
@@ -663,9 +628,7 @@ header{
   letter-spacing:1px;
 }
 
-.feature-content .section-label{
-  color:var(--gold-light);
-}
+.feature-content .section-label{color:var(--gold-light)}
 
 .feature-content h2{
   font-family:var(--heading);
@@ -675,9 +638,7 @@ header{
   margin-bottom:21px;
 }
 
-.feature-content h2 span{
-  color:var(--gold-light);
-}
+.feature-content h2 span{color:var(--gold-light)}
 
 .feature-description{
   color:#b9c4d2;
@@ -772,6 +733,13 @@ header{
   font-size:15px;
 }
 
+.award p{
+  color:#aab7c6;
+  font-size:11px;
+  line-height:1.7;
+  margin-top:6px;
+}
+
 .feature-closing{
   color:#aab7c6;
   font-size:12px;
@@ -783,7 +751,7 @@ header{
 
 .feature-gallery{
   display:grid;
-  grid-template-columns:1fr 1fr;
+  grid-template-columns:repeat(2,minmax(0,1fr));
   gap:18px;
   margin-top:70px;
 }
@@ -802,9 +770,7 @@ header{
   transition:transform .5s ease;
 }
 
-.feature-gallery-item:hover img{
-  transform:scale(1.035);
-}
+.feature-gallery-item:hover img{transform:scale(1.035)}
 
 .gallery-caption{
   position:absolute;
@@ -821,13 +787,9 @@ header{
 
 /* VIDEO */
 
-.video-section{
-  margin-top:65px;
-}
+.video-section{margin-top:65px}
 
-.video-heading{
-  margin-bottom:20px;
-}
+.video-heading{margin-bottom:20px}
 
 .video-heading h3{
   font-family:var(--heading);
@@ -968,9 +930,7 @@ footer{
   transition:.2s;
 }
 
-.footer-col a:hover{
-  color:var(--gold-light);
-}
+.footer-col a:hover{color:var(--gold-light)}
 
 .footer-bottom{
   border-top:1px solid rgba(255,255,255,.1);
@@ -998,71 +958,27 @@ footer{
 /* RESPONSIVE */
 
 @media(max-width:1100px){
-  .players-grid{
-    grid-template-columns:repeat(4,minmax(0,1fr));
-  }
-
-  .feature-grid{
-    gap:35px;
-  }
-
-  .nav-links{
-    gap:19px;
-  }
+  .players-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .feature-grid{gap:35px}
+  .nav-links{gap:17px}
 }
 
 @media(max-width:850px){
-  .players-grid{
-    grid-template-columns:repeat(3,minmax(0,1fr));
-  }
-
-  .feature-grid{
-    grid-template-columns:1fr 1fr;
-    gap:25px;
-  }
-
-  .feature-main-image{
-    height:430px;
-  }
-
-  .feature-image-wrap{
-    min-height:430px;
-  }
-
-  .footer-top{
-    gap:30px;
-  }
-
-  .nav-links{
-    gap:14px;
-  }
-
-  .nav-links a{
-    font-size:10px;
-  }
+  .players-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .feature-grid{grid-template-columns:1fr 1fr;gap:25px}
+  .feature-main-image{height:430px}
+  .feature-image-wrap{min-height:430px}
+  .footer-top{gap:30px}
+  .nav-links{gap:12px}
+  .nav-links a{font-size:10px}
 }
 
 @media(max-width:650px){
-  .container{
-    width:calc(100% - 30px);
-  }
-
-  .navbar{
-    height:68px;
-  }
-
-  .brand img{
-    width:40px;
-    height:43px;
-  }
-
-  .brand-text strong{
-    font-size:12px;
-  }
-
-  .menu-btn{
-    display:block;
-  }
+  .container{width:calc(100% - 30px)}
+  .navbar{height:68px}
+  .brand img{width:40px;height:43px}
+  .brand-text strong{font-size:12px}
+  .menu-btn{display:block}
 
   .nav-links{
     position:absolute;
@@ -1079,9 +995,7 @@ footer{
     box-shadow:0 15px 25px rgba(7,20,38,.07);
   }
 
-  .nav-links.open{
-    display:flex;
-  }
+  .nav-links.open{display:flex}
 
   .nav-links a{
     font-size:12px;
@@ -1089,9 +1003,7 @@ footer{
     border-bottom:1px solid #f0f2f5;
   }
 
-  .nav-links a.active:after{
-    display:none;
-  }
+  .nav-links a.active:after{display:none}
 
   .nav-links .nav-cta{
     margin-top:12px;
@@ -1099,132 +1011,64 @@ footer{
     border:0;
   }
 
-  .hero{
-    padding:75px 0 70px;
-  }
+  .hero{padding:75px 0 70px}
+  .hero h1{letter-spacing:-2px}
+  .hero p{font-size:12px}
+  .section{padding:65px 0}
 
-  .hero h1{
-    letter-spacing:-2px;
-  }
+  .section-heading{display:block}
+  .section-heading p{margin-top:14px}
 
-  .hero p{
-    font-size:12px;
-  }
-
-  .section{
-    padding:65px 0;
-  }
-
-  .section-heading{
-    display:block;
-  }
-
-  .section-heading p{
-    margin-top:14px;
-  }
-
-  .squad-toolbar{
-    align-items:stretch;
-  }
-
-  .squad-tabs{
-    width:100%;
-  }
-
-  .squad-tab{
-    flex:1;
-    padding:12px 8px;
-  }
-
-  .search-box{
-    width:100%;
-  }
+  .squad-toolbar{align-items:stretch}
+  .squad-tabs{width:100%}
+  .squad-tab{flex:1;padding:12px 8px}
+  .search-box{width:100%}
 
   .players-grid{
     grid-template-columns:repeat(2,minmax(0,1fr));
     gap:12px;
   }
 
-  .player-card{
-    height:380px;
-  }
+  .player-card{height:380px}
+  .player-photo{height:240px}
+  .player-info{padding:16px 11px}
+  .player-name{font-size:15px}
+  .player-position{font-size:9px}
 
-  .player-photo{
-    height:240px;
-  }
-
-  .player-info{
-    padding:16px 11px;
-  }
-
-  .player-name{
-    font-size:15px;
-  }
-
-  .player-position{
-    font-size:9px;
-  }
-
-  .feature-section{
-    padding:70px 0;
-  }
-
-  .feature-grid{
-    grid-template-columns:1fr;
-    gap:35px;
-  }
-
-  .feature-main-image{
-    height:420px;
-  }
-
-  .feature-image-wrap{
-    min-height:420px;
-  }
-
-  .feature-content h2{
-    font-size:37px;
-  }
+  .feature-section{padding:70px 0}
+  .feature-grid{grid-template-columns:1fr;gap:35px}
+  .feature-main-image{height:420px}
+  .feature-image-wrap{min-height:420px}
+  .feature-content h2{font-size:37px}
 
   .feature-gallery{
     margin-top:45px;
     gap:10px;
   }
 
-  .feature-gallery-item{
-    height:190px;
-  }
+  .feature-gallery-item{height:190px}
 
   .gallery-caption{
     font-size:10px;
     padding:30px 10px 12px;
   }
 
-  .video-section{
-    margin-top:45px;
-  }
+  .video-section{margin-top:45px}
 
   .join-box{
     display:block;
     padding:27px 22px;
   }
 
-  .join-box h2{
-    font-size:24px;
-  }
-
-  .join-btn{
-    margin-top:22px;
-  }
+  .join-box h2{font-size:24px}
+  .join-btn{margin-top:22px}
 
   .footer-top{
     grid-template-columns:1fr 1fr;
     gap:35px 20px;
   }
 
-  .footer-top > div:first-child{
-    grid-column:1/-1;
-  }
+  .footer-top>div:first-child{grid-column:1/-1}
 
   .footer-bottom{
     flex-direction:column;
@@ -1232,34 +1076,19 @@ footer{
   }
 }
 
+@media(max-width:420px){
+  .feature-gallery{grid-template-columns:1fr}
+  .feature-gallery-item{height:230px}
+}
+
 @media(max-width:360px){
-  .player-card{
-    height:365px;
-  }
-
-  .player-photo{
-    height:225px;
-  }
-
-  .player-info{
-    height:140px;
-  }
-
-  .player-name{
-    font-size:13px;
-  }
-
-  .feature-stats{
-    gap:6px;
-  }
-
-  .feature-stat{
-    padding:13px 8px;
-  }
-
-  .feature-stat strong{
-    font-size:20px;
-  }
+  .player-card{height:365px}
+  .player-photo{height:225px}
+  .player-info{height:140px}
+  .player-name{font-size:13px}
+  .feature-stats{gap:6px}
+  .feature-stat{padding:13px 8px}
+  .feature-stat strong{font-size:20px}
 }
 
 /* REDUCED MOTION */
@@ -1286,8 +1115,8 @@ footer{
 <!-- ANNOUNCEMENT -->
 
 <div class="announcement">
-  <span>SUPER STAR FOOTBALL ACADEMY</span>
-  &nbsp; | &nbsp; DEVELOPING THE NEXT GENERATION
+  <span>EST. 2024</span>
+  &nbsp; · &nbsp; MINNA, NIGER STATE, NIGERIA
 </div>
 
 <!-- HEADER -->
@@ -1304,7 +1133,9 @@ footer{
       </div>
     </a>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Open navigation"
+      aria-expanded="false">
       ☰
     </button>
 
@@ -1312,7 +1143,7 @@ footer{
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="players.html" class="active">Players</a>
-      <a href="coaches.html">Coaches</a>
+      <a href="management.html">Management</a>
       <a href="gallery.html">Gallery</a>
       <a href="matches.html">Matches</a>
       <a href="contact.html" class="nav-cta">Contact Us</a>
@@ -1325,7 +1156,6 @@ footer{
 
 <section class="hero">
   <div class="container">
-
     <div class="hero-content reveal">
 
       <div class="eyebrow">THE NEXT GENERATION</div>
@@ -1347,18 +1177,15 @@ footer{
       </div>
 
     </div>
-
   </div>
 </section>
 
 <!-- PLAYER DIRECTORY -->
 
 <section class="section players-section" id="players">
-
   <div class="container">
 
     <div class="section-heading reveal">
-
       <div>
         <div class="section-label">THE ACADEMY SQUADS</div>
         <h2>Meet the players.</h2>
@@ -1368,7 +1195,6 @@ footer{
         Our development squads provide young players with an
         environment to learn, improve and grow through football.
       </p>
-
     </div>
 
     <div class="squad-toolbar reveal">
@@ -1376,20 +1202,20 @@ footer{
       <div class="squad-tabs" role="tablist" aria-label="Choose player squad">
 
         <button class="squad-tab active"
-                id="u13Tab"
-                type="button"
-                role="tab"
-                aria-selected="true"
-                data-team="u13">
+          id="u13Tab"
+          type="button"
+          role="tab"
+          aria-selected="true"
+          data-team="u13">
           UNDER-13
         </button>
 
         <button class="squad-tab"
-                id="u15Tab"
-                type="button"
-                role="tab"
-                aria-selected="false"
-                data-team="u15">
+          id="u15Tab"
+          type="button"
+          role="tab"
+          aria-selected="false"
+          data-team="u15">
           UNDER-15
         </button>
 
@@ -1401,20 +1227,14 @@ footer{
           type="search"
           id="playerSearch"
           placeholder="Search player name..."
-          aria-label="Search players by name"
-        >
+          aria-label="Search players by name">
       </div>
 
     </div>
 
     <div class="squad-info">
-
       <h3 id="squadTitle">Under-13 Squad</h3>
-
-      <span class="player-count" id="playerCount">
-        20 player profiles
-      </span>
-
+      <span class="player-count" id="playerCount">3 player profiles</span>
     </div>
 
     <div class="players-grid" id="playersGrid"></div>
@@ -1425,13 +1245,11 @@ footer{
     </div>
 
   </div>
-
 </section>
 
 <!-- DAUDA UMAR FEATURE -->
 
 <section class="feature-section">
-
   <div class="container feature-inner">
 
     <div class="feature-topline reveal">
@@ -1447,8 +1265,7 @@ footer{
           alt="Dauda Umar"
           class="feature-main-image"
           loading="lazy"
-          onerror="this.style.display='none'"
-        >
+          onerror="this.style.display='none'">
 
         <div class="feature-image-caption">
           <strong>DAUDA UMAR</strong>
@@ -1487,25 +1304,26 @@ footer{
         <div class="feature-stats">
 
           <div class="feature-stat">
-            <strong>45</strong>
-            <span>Minutes played</span>
+            <strong>15</strong>
+            <span>Matches played</span>
           </div>
 
           <div class="feature-stat">
-            <strong>01</strong>
-            <span>Brilliant assist</span>
+            <strong>06</strong>
+            <span>Assists</span>
           </div>
 
           <div class="feature-stat">
-            <strong>01</strong>
-            <span>Match award</span>
+            <strong>03</strong>
+            <span>Times MVP</span>
           </div>
 
         </div>
 
         <div class="award">
-          <small>RECOGNITION</small>
-          <strong>OVERALL BEST PLAYER OF THE MATCH</strong>
+          <small>PLAYER RECOGNITION</small>
+          <strong>3-TIME MOST VALUABLE PLAYER</strong>
+          <p>Recognition for three MVP performances.</p>
         </div>
 
         <p class="feature-closing">
@@ -1517,38 +1335,56 @@ footer{
 
     </div>
 
-    <!-- FEATURE PHOTOS -->
+    <!-- DAUDA UMAR PHOTO GALLERY -->
 
     <div class="feature-gallery reveal">
 
       <div class="feature-gallery-item">
-
         <img
           src="dauda-celebration.jpg"
           alt="Dauda Umar celebrating"
           loading="lazy"
-          onerror="this.style.display='none'"
-        >
+          onerror="this.style.display='none'">
 
         <div class="gallery-caption">
           A MOMENT WORTH CELEBRATING
         </div>
-
       </div>
 
       <div class="feature-gallery-item">
-
         <img
           src="dauda-video-cover.jpg"
           alt="Dauda Umar football journey"
           loading="lazy"
-          onerror="this.style.display='none'"
-        >
+          onerror="this.style.display='none'">
 
         <div class="gallery-caption">
           THE JOURNEY CONTINUES
         </div>
+      </div>
 
+      <div class="feature-gallery-item">
+        <img
+          src="dauda-training-1.jpg"
+          alt="Dauda Umar with his teammates on the training ground"
+          loading="lazy"
+          onerror="this.style.display='none'">
+
+        <div class="gallery-caption">
+          WITH THE TEAM ON THE FIELD
+        </div>
+      </div>
+
+      <div class="feature-gallery-item">
+        <img
+          src="dauda-training-2.jpg"
+          alt="Dauda Umar during a team training session"
+          loading="lazy"
+          onerror="this.style.display='none'">
+
+        <div class="gallery-caption">
+          TRAINING AND TEAM DEVELOPMENT
+        </div>
       </div>
 
     </div>
@@ -1559,37 +1395,32 @@ footer{
 
       <div class="video-heading">
         <h3>His journey in motion.</h3>
-
         <p>
           A glimpse into Dauda's football journey and experiences.
         </p>
       </div>
 
       <div class="video-container">
-
         <video
           controls
           playsinline
           preload="metadata"
-          poster="dauda-video-cover.jpg"
-        >
+          poster="dauda-video-cover.jpg">
+
           <source src="dauda-umar.mp4" type="video/mp4">
 
           Your browser does not support video playback.
         </video>
-
       </div>
 
     </div>
 
   </div>
-
 </section>
 
 <!-- JOIN CTA -->
 
 <section class="join-section">
-
   <div class="container">
 
     <div class="join-box reveal">
@@ -1613,13 +1444,11 @@ footer{
     </div>
 
   </div>
-
 </section>
 
 <!-- FOOTER -->
 
 <footer>
-
   <div class="container">
 
     <div class="footer-top">
@@ -1644,33 +1473,31 @@ footer{
       </div>
 
       <div class="footer-col">
-
         <h4>EXPLORE</h4>
 
         <a href="index.html">Home</a>
         <a href="about.html">About Us</a>
         <a href="players.html">Our Players</a>
-        <a href="coaches.html">Our Coaches</a>
+        <a href="management.html">Management</a>
         <a href="gallery.html">Gallery</a>
-
       </div>
 
       <div class="footer-col">
-
         <h4>CONNECT</h4>
 
         <a href="contact.html">Contact Us</a>
 
-        <a href="https://wa.me/2348037020399" target="_blank" rel="noopener">
+        <a href="https://wa.me/2348037020399"
+          target="_blank"
+          rel="noopener">
           WhatsApp
         </a>
 
         <a href="https://www.tiktok.com/@superstarfootballacademy"
-           target="_blank"
-           rel="noopener">
+          target="_blank"
+          rel="noopener">
           TikTok
         </a>
-
       </div>
 
     </div>
@@ -1687,7 +1514,6 @@ footer{
     </div>
 
   </div>
-
 </footer>
 
 <script>
@@ -1698,27 +1524,25 @@ footer{
 
 const u13Players = [
   {
-    name: "Abdullahi Musa",
-    position: "Striker",
-    age: 13,
-    number: 9,
-    image: "player1.png"
+    name:"Abdullahi Musa",
+    position:"Striker",
+    age:13,
+    number:9,
+    image:"player1.png"
   },
-  
   {
-    name: "Ibrahim Aliyu",
-    position: "Midfielder",
-    age: 12,
-    number: 8,
-    image: "player2.png"
+    name:"Ibrahim Aliyu",
+    position:"Midfielder",
+    age:12,
+    number:8,
+    image:"player2.png"
   },
-  
   {
-    name: "Usman Bello",
-    position: "Defender",
-    age: 13,
-    number: 4,
-    image: "player3.png"
+    name:"Usman Bello",
+    position:"Defender",
+    age:13,
+    number:4,
+    image:"player3.png"
   }
 ];
 
@@ -1752,7 +1576,6 @@ let currentTeam = "u13";
 function createPlayerCard(player){
 
   const card = document.createElement("article");
-
   card.className = "player-card";
 
   const photo = document.createElement("div");
@@ -1803,7 +1626,6 @@ function createPlayerCard(player){
     : `${player.age} years`;
 
   info.append(name,position,age);
-
   card.append(photo,info);
 
   return card;
@@ -1852,7 +1674,6 @@ function switchSquad(team,updateURL=true){
     const active = tab.dataset.team === team;
 
     tab.classList.toggle("active",active);
-
     tab.setAttribute("aria-selected",String(active));
 
   });
@@ -1867,23 +1688,17 @@ function switchSquad(team,updateURL=true){
   if(updateURL){
 
     const url = new URL(window.location.href);
-
     url.searchParams.set("team",team);
 
     history.replaceState({}, "", url);
 
   }
-
 }
 
 squadTabs.forEach(tab=>{
-
   tab.addEventListener("click",()=>{
-
     switchSquad(tab.dataset.team);
-
   });
-
 });
 
 playerSearch.addEventListener("input",renderPlayers);
@@ -1893,7 +1708,6 @@ playerSearch.addEventListener("input",renderPlayers);
 ================================= */
 
 const urlParams = new URLSearchParams(window.location.search);
-
 const requestedTeam = urlParams.get("team");
 
 if(requestedTeam === "u13" || requestedTeam === "u15"){
@@ -1948,7 +1762,6 @@ if("IntersectionObserver" in window){
       if(entry.isIntersecting){
 
         entry.target.classList.add("visible");
-
         obs.unobserve(entry.target);
 
       }
@@ -1956,9 +1769,7 @@ if("IntersectionObserver" in window){
     });
 
   },{
-
     threshold:0.12
-
   });
 
   revealElements.forEach(element=>observer.observe(element));

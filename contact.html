@@ -7,10 +7,10 @@
 
 <title>Contact Us | Super Star Football Academy</title>
 
-<meta name="description" content="Contact Super Star Football Academy in Minna, Niger State. Enquire about football trials, training schedules and joining our Under-13 and Under-15 teams.">
+<meta name="description" content="Contact Super Star Football Academy in Minna, Niger State. Enquire about free football training, trials and joining our Under-13 and Under-15 squads.">
 
 <meta property="og:title" content="Contact | Super Star Football Academy">
-<meta property="og:description" content="Get in touch with Super Star Football Academy. Find our training location, schedule and contact details.">
+<meta property="og:description" content="Get in touch with Super Star Football Academy. Enquire about free training, football trials and joining the academy.">
 <meta property="og:type" content="website">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,13 +21,16 @@
 <style>
 :root {
     --navy: #071426;
-    --navy-deep: #10243D;
+    --navy-deep: #040D19;
+    --navy-soft: #10243D;
     --white: #FFFFFF;
     --soft: #F6F8FA;
     --gold: #C8A45D;
+    --gold-light: #E2C78E;
     --muted: #778397;
     --border: #E7EBF0;
     --green: #18864B;
+
     --font-heading: 'Space Grotesk', sans-serif;
     --font-body: 'Inter', sans-serif;
 }
@@ -71,11 +74,11 @@ img {
 /* ANNOUNCEMENT */
 
 .announcement {
-    background: var(--navy);
+    background: var(--navy-deep);
     color: white;
     text-align: center;
     padding: 10px 15px;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 600;
     letter-spacing: 1.1px;
 }
@@ -92,7 +95,8 @@ img {
     align-items: center;
     background: white;
     border-bottom: 1px solid var(--border);
-    position: relative;
+    position: sticky;
+    top: 0;
     z-index: 100;
 }
 
@@ -136,11 +140,11 @@ img {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 27px;
+    gap: 25px;
 }
 
 .nav-links a {
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 600;
     color: #536074;
     transition: color .25s;
@@ -170,7 +174,7 @@ img {
 }
 
 .nav-cta:hover {
-    background: var(--navy-deep);
+    background: var(--navy-soft);
     transform: translateY(-2px);
 }
 
@@ -186,7 +190,9 @@ img {
 /* HERO */
 
 .page-hero {
-    background: var(--navy);
+    background:
+        radial-gradient(circle at 85% 20%, rgba(200,164,93,.10), transparent 32%),
+        linear-gradient(120deg, var(--navy-deep), var(--navy));
     color: white;
     padding: 90px 0 95px;
     position: relative;
@@ -325,12 +331,13 @@ img {
     border: 1px solid var(--border);
     padding: 28px;
     min-height: 205px;
-    transition: transform .3s, border-color .3s;
+    transition: transform .3s, border-color .3s, box-shadow .3s;
 }
 
 .contact-card:hover {
     transform: translateY(-5px);
     border-color: rgba(200,164,93,.65);
+    box-shadow: 0 12px 30px rgba(7,20,38,.05);
 }
 
 .card-icon {
@@ -405,14 +412,7 @@ img {
     font-size: 12px;
     color: #AEBBCB;
     line-height: 1.7;
-}
-
-.phone-number {
-    font-family: var(--font-heading);
-    font-size: clamp(20px, 3vw, 29px);
-    font-weight: 700;
-    color: var(--gold);
-    white-space: nowrap;
+    max-width: 470px;
 }
 
 .phone-actions {
@@ -431,6 +431,7 @@ img {
     font-size: 11px;
     font-weight: 700;
     transition: transform .25s, background .25s;
+    cursor: pointer;
 }
 
 .button:hover {
@@ -442,9 +443,8 @@ img {
     color: var(--navy);
 }
 
-.button-outline {
-    border: 1px solid rgba(255,255,255,.3);
-    color: white;
+.button-gold:hover {
+    background: var(--gold-light);
 }
 
 .button-whatsapp {
@@ -517,6 +517,7 @@ img {
 
 .squad-schedule {
     border: 1px solid var(--border);
+    background: white;
 }
 
 .schedule-heading {
@@ -581,6 +582,36 @@ img {
     font-weight: 600;
 }
 
+/* TRAINING DETAILS */
+
+.training-details {
+    margin-top: 18px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.detail-item {
+    padding: 16px;
+    background: var(--soft);
+    border: 1px solid var(--border);
+}
+
+.detail-item small {
+    display: block;
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+}
+
+.detail-item strong {
+    font-family: var(--font-heading);
+    font-size: 13px;
+}
+
 /* TRAINING LOCATION */
 
 .location-section {
@@ -634,7 +665,9 @@ img {
 
 .location-visual {
     min-height: 330px;
-    background: linear-gradient(135deg, rgba(7,20,38,.96), rgba(16,36,61,.92));
+    background:
+        radial-gradient(circle at center, rgba(200,164,93,.12), transparent 55%),
+        linear-gradient(135deg, var(--navy-deep), var(--navy-soft));
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -705,7 +738,9 @@ img {
 
 .join-section {
     padding: 85px 0;
-    background: var(--navy);
+    background:
+        radial-gradient(circle at 50% 0%, rgba(200,164,93,.10), transparent 45%),
+        var(--navy);
     color: white;
     text-align: center;
 }
@@ -777,7 +812,7 @@ img {
 /* FOOTER */
 
 .footer {
-    background: #050F1D;
+    background: var(--navy-deep);
     color: white;
     padding: 60px 0 25px;
 }
@@ -867,7 +902,7 @@ img {
 
 /* RESPONSIVE */
 
-@media(max-width: 900px) {
+@media(max-width: 1050px) {
     .nav-links {
         gap: 16px;
     }
@@ -875,7 +910,9 @@ img {
     .nav-links a {
         font-size: 10px;
     }
+}
 
+@media(max-width: 900px) {
     .training-layout {
         gap: 30px;
     }
@@ -979,10 +1016,6 @@ img {
         flex: 1;
     }
 
-    .phone-number {
-        font-size: 20px;
-    }
-
     .training-layout {
         grid-template-columns: 1fr;
         gap: 35px;
@@ -1024,6 +1057,10 @@ img {
     .phone-actions {
         flex-direction: column;
     }
+
+    .training-details {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media(prefers-reduced-motion: reduce) {
@@ -1045,12 +1082,20 @@ img {
 
 <body>
 
+<!-- ANNOUNCEMENT -->
+
+<div class="announcement">
+    DEVELOPING TALENT. BUILDING FUTURES. <span>EST. 2024</span>
+</div>
+
+<!-- HEADER -->
 
 <header class="site-header">
     <div class="container nav-wrapper">
 
         <a href="index.html" class="logo">
             <img src="logo.png" alt="Super Star Football Academy crest">
+
             <div class="brand-name">
                 SUPER STAR
                 <span>FOOTBALL ACADEMY</span>
@@ -1059,19 +1104,20 @@ img {
 
         <button class="menu-btn" id="menuBtn"
                 aria-label="Open navigation"
-                aria-expanded="false">
+                aria-expanded="false"
+                aria-controls="navLinks">
             ☰
         </button>
 
-        <nav class="nav-links" id="navLinks">
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="about.html">About</a>
             <a href="players.html">Players</a>
-            <a href="coaches.html">Coaches</a>
+            <a href="management.html">Management</a>
             <a href="gallery.html">Gallery</a>
             <a href="matches.html">Matches</a>
             <a href="achievements.html">Achievements</a>
-            <a href="contact.html" class="active nav-cta">Contact Us</a>
+            <a href="contact.html" class="active nav-cta" aria-current="page">Contact Us</a>
         </nav>
 
     </div>
@@ -1094,7 +1140,7 @@ img {
 
             <p>
                 Interested in joining Super Star Football Academy?
-                Have questions about our training or trials?
+                Have questions about our free training or football trials?
                 Reach out to us and take the first step.
             </p>
 
@@ -1142,6 +1188,7 @@ img {
                 </div>
 
                 <h3>Call the Academy</h3>
+
                 <p>
                     Contact us directly for information about joining,
                     training and football trials.
@@ -1162,9 +1209,10 @@ img {
                 </div>
 
                 <h3>Visit the Academy</h3>
+
                 <p>
-                    Find us at London Street, Area 2, Minna,
-                    Niger State.
+                    Find us at No. 9, London Street, Area 2,
+                    Minna, Niger State.
                 </p>
 
                 <a href="https://www.google.com/maps/search/?api=1&query=Dutsen+Kura+Primary+School+Minna+Niger+State"
@@ -1184,13 +1232,14 @@ img {
                 </div>
 
                 <h3>Training Hours</h3>
+
                 <p>
-                    Our training sessions run in the afternoon,
-                    giving players time to develop their game.
+                    Our Under-13 and Under-15 squads train on
+                    designated days in the afternoon.
                 </p>
 
                 <div class="card-link">
-                    Every training day · 4 PM – 6 PM
+                    4:00 PM – 6:00 PM
                 </div>
             </article>
 
@@ -1203,6 +1252,7 @@ img {
                 </div>
 
                 <h3>Follow Our Journey</h3>
+
                 <p>
                     Keep up with academy activities, players,
                     training moments and updates.
@@ -1224,9 +1274,11 @@ img {
 
             <div>
                 <h3>Have a question? Talk to us.</h3>
+
                 <p>
                     Call or send us a WhatsApp message about registration,
                     available trials and training arrangements.
+                    Our training is free.
                 </p>
             </div>
 
@@ -1268,14 +1320,28 @@ img {
 
                 <p>
                     Super Star Football Academy organises training
-                    sessions for its Under-13 and Under-15 squads.
+                    sessions for two squads: Under-13 and Under-15.
                     Each group has its designated training days.
                 </p>
 
                 <div class="training-time">
-                    <small>DAILY TRAINING HOURS</small>
+                    <small>TRAINING HOURS</small>
                     <strong>4:00 – 6:00 PM</strong>
                     <span>Afternoon training sessions</span>
+                </div>
+
+                <div class="training-details">
+
+                    <div class="detail-item">
+                        <small>Training Venue</small>
+                        <strong>Community Pitch</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <small>Training Fees</small>
+                        <strong>Free</strong>
+                    </div>
+
                 </div>
 
             </div>
@@ -1334,7 +1400,8 @@ img {
             <div class="eyebrow">FIND US</div>
             <h2>Where the journey happens.</h2>
             <p>
-                Visit our training location in Minna, Niger State.
+                Visit Super Star Football Academy in Minna,
+                Niger State, Nigeria.
             </p>
         </div>
 
@@ -1345,12 +1412,14 @@ img {
                 <h3>Visit Super Star Football Academy.</h3>
 
                 <p>
-                    Our players train at a community sports location
-                    in the London Street, Area 2 area of Minna.
+                    Our academy is located on London Street,
+                    Area 2, Minna. Training sessions take place
+                    at the community pitch.
                 </p>
 
                 <div class="location-address">
                     <small>Academy Address</small>
+
                     <strong>
                         No. 9, London Street,<br>
                         Area 2, Minna,<br>
@@ -1359,11 +1428,12 @@ img {
                 </div>
 
                 <div class="location-address">
-                    <small>Training Location</small>
+                    <small>Training Venue</small>
+
                     <strong>
+                        Community Pitch,<br>
                         London Street, Area 2,<br>
-                        Dutsen Kura Primary School /<br>
-                        Bahago Sports Complex.
+                        Minna, Niger State.
                     </strong>
                 </div>
 
@@ -1391,7 +1461,7 @@ img {
 
                 <p>
                     London Street, Area 2.<br>
-                    Dutsen Kura Primary School / Bahago Sports Complex.
+                    Super Star Football Academy.
                 </p>
 
             </div>
@@ -1481,7 +1551,7 @@ img {
                 <a href="index.html">Home</a>
                 <a href="about.html">About Us</a>
                 <a href="players.html">Our Players</a>
-                <a href="coaches.html">Our Coaches</a>
+                <a href="management.html">Management</a>
             </div>
 
             <div class="footer-column">
@@ -1494,14 +1564,25 @@ img {
 
             <div class="footer-column">
                 <h4>GET IN TOUCH</h4>
+
                 <a href="tel:+2348037020399">08037020399</a>
+
                 <a href="https://wa.me/2348037020399"
                    target="_blank"
-                   rel="noopener noreferrer">WhatsApp Us</a>
-                <p>London Street, Area 2,<br>Minna, Niger State.</p>
+                   rel="noopener noreferrer">
+                    WhatsApp Us
+                </a>
+
+                <p>
+                    London Street, Area 2,<br>
+                    Minna, Niger State.
+                </p>
+
                 <a href="https://www.tiktok.com/@superstarfootballacademy"
                    target="_blank"
-                   rel="noopener noreferrer">TikTok ↗</a>
+                   rel="noopener noreferrer">
+                    TikTok ↗
+                </a>
             </div>
 
         </div>
@@ -1523,24 +1604,55 @@ const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
 menuBtn.addEventListener("click", () => {
+
     const isOpen = navLinks.classList.toggle("open");
 
     menuBtn.setAttribute("aria-expanded", String(isOpen));
+
     menuBtn.setAttribute(
         "aria-label",
         isOpen ? "Close navigation" : "Open navigation"
     );
 
     menuBtn.textContent = isOpen ? "✕" : "☰";
+
 });
 
+/* CLOSE MENU AFTER NAVIGATION */
+
 navLinks.querySelectorAll("a").forEach(link => {
+
     link.addEventListener("click", () => {
+
         navLinks.classList.remove("open");
+
         menuBtn.setAttribute("aria-expanded", "false");
         menuBtn.setAttribute("aria-label", "Open navigation");
+
         menuBtn.textContent = "☰";
+
     });
+
+});
+
+/* CLOSE MENU WHEN CLICKING OUTSIDE */
+
+document.addEventListener("click", event => {
+
+    const clickedInsideMenu = navLinks.contains(event.target);
+    const clickedMenuButton = menuBtn.contains(event.target);
+
+    if (!clickedInsideMenu && !clickedMenuButton) {
+
+        navLinks.classList.remove("open");
+
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "Open navigation");
+
+        menuBtn.textContent = "☰";
+
+    }
+
 });
 
 /* FOOTER YEAR */
@@ -1559,8 +1671,11 @@ if ("IntersectionObserver" in window) {
         entries.forEach(entry => {
 
             if (entry.isIntersecting) {
+
                 entry.target.classList.add("visible");
+
                 observer.unobserve(entry.target);
+
             }
 
         });
