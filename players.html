@@ -1517,276 +1517,175 @@ footer{
 </footer>
 
 <script>
-
-/* =================================
-   PLAYER DATA
-================================= */
-
+/* UNDER-13 PLAYERS */
 const u13Players = [
-  {
-    name:"Abdullahi Musa",
-    position:"Striker",
-    age:13,
-    number:9,
-    image:"player1.png"
-  },
-  {
-    name:"Ibrahim Aliyu",
-    position:"Midfielder",
-    age:12,
-    number:8,
-    image:"player2.png"
-  },
-  {
-    name:"Usman Bello",
-    position:"Defender",
-    age:13,
-    number:4,
-    image:"player3.png"
-  }
+  {name:"Dahiru Kabir",position:"Defender",age:14,number:5,image:"player1.png"},
+  {name:"Shehu Usman",position:"Midfielder",age:14,number:10,image:"player2.png"},
+  {name:"Abdulrahman Katako",position:"Winger",age:13,number:20,image:"player3.png"},
+  {name:"Abdulrahman Ado",position:"Striker",age:14,number:9,image:"player4.png"},
+  {name:"Usman Hassan",position:"Winger",age:13,number:11,image:"player5.png"},
+  {name:"Aliyu Tauheed",position:"Midfielder",age:14,number:15,image:"player6.png"},
+  {name:"Ibrahim Iliyasu",position:"Midfielder",age:13,number:8,image:"player7.png"},
+  {name:"Khalipha Mohammed",position:"Midfielder",age:14,number:26,image:"player8.png"},
+  {name:"Usman Abubakar",position:"Midfielder",age:13,number:17,image:"player9.png"},
+  {name:"Ashraf Aliyu",position:"Winger",age:14,number:13,image:"player10.png"},
+  {name:"Isah Adamu",position:"Midfielder",age:13,number:14,image:"player11.png"},
+  {name:"Abubakar Mahmud",position:"Defender",age:14,number:18,image:"player12.png"},
+  {name:"Muhammad Uwais",position:"Winger",age:14,number:19,image:"player13.png"}
 ];
-
-const u15Players = Array.from({length:20},(_,i)=>({
-  name:`Player ${String(i+21).padStart(2,"0")}`,
-  position:"To be updated",
-  age:"—",
-  number:"—",
-  image:`player${i+21}.png`
-}));
-
+/* UNDER-15 PLAYERS */
+const u15Players = [
+  {name:"Muhammad Umar",position:"Defender",age:14,number:30,image:"player30.png"},
+  {name:"Abdulrahman Mahmud",position:"Defender",age:15,number:24,image:"player31.png"},
+  {name:"Umar Abdullahi",position:"Defender",age:15,number:4,image:"player32.png"},
+  {name:"Muhammad Saminu",position:"Striker",age:15,number:9,image:"player33.png"},
+  {name:"Muhammad Isah",position:"Winger",age:14,number:7,image:"player34.png"},
+  {name:"Suleiman Madiwu",position:"Striker",age:15,number:21,image:"player35.png"},
+  {name:"Umar Faiz",position:"Midfielder",age:14,number:22,image:"player36.png"},
+  {name:"Abdulsalam Ndanusa",position:"Striker",age:15,number:19,image:"player37.png"},
+  {name:"Adamu Abubakar",position:"Midfielder",age:14,number:8,image:"player38.png"},
+  {name:"Abubakar Abubakar",position:"Striker",age:15,number:20,image:"player39.png"},
+  {name:"Imran Maburya",position:"Defender",age:14,number:23,image:"player40.png"},
+  {name:"Emmanuel Olatayo",position:"Midfielder",age:14,number:11,image:"player41.png"},
+  {name:"Yusuf Imran",position:"Winger",age:14,number:17,image:"player42.png"},
+  {name:"Abdulshakur Idris",position:"Midfielder",age:15,number:16,image:"player43.png"},
+  {name:"Abdulrahman Mahmud",position:"Midfielder",age:15,number:6,image:"player44.png"},
+  {name:"Haruna Ibrahim",position:"Winger",age:14,number:18,image:"player45.png"}
+];
 const squads = {
   u13:u13Players,
   u15:u15Players
 };
-
-/* =================================
-   PLAYER DIRECTORY
-================================= */
-
+/* PLAYER DIRECTORY */
 const playersGrid = document.getElementById("playersGrid");
 const playerSearch = document.getElementById("playerSearch");
 const playerCount = document.getElementById("playerCount");
 const squadTitle = document.getElementById("squadTitle");
 const emptyState = document.getElementById("emptyState");
-
 const squadTabs = document.querySelectorAll(".squad-tab");
-
 let currentTeam = "u13";
-
 function createPlayerCard(player){
-
   const card = document.createElement("article");
   card.className = "player-card";
-
   const photo = document.createElement("div");
   photo.className = "player-photo";
-
   const img = document.createElement("img");
   img.src = player.image;
   img.alt = player.name;
   img.loading = "lazy";
-
   const fallback = document.createElement("div");
   fallback.className = "photo-fallback";
-
   const initials = document.createElement("span");
   initials.textContent = "SSFA";
-
   const fallbackLabel = document.createElement("small");
   fallbackLabel.textContent = "PLAYER PROFILE";
-
   fallback.append(initials,fallbackLabel);
-
   img.addEventListener("error",()=>{
     img.style.display = "none";
     fallback.style.display = "flex";
   });
-
   const jersey = document.createElement("div");
   jersey.className = "jersey-number";
   jersey.textContent = player.number;
-
   photo.append(img,fallback,jersey);
-
   const info = document.createElement("div");
   info.className = "player-info";
-
   const name = document.createElement("h3");
   name.className = "player-name";
   name.textContent = player.name;
-
   const position = document.createElement("div");
   position.className = "player-position";
   position.textContent = player.position;
-
   const age = document.createElement("div");
   age.className = "player-age";
-  age.textContent = player.age === "—"
-    ? "Age —"
-    : `${player.age} years`;
-
+  age.textContent = `${player.age} years`;
   info.append(name,position,age);
   card.append(photo,info);
-
   return card;
 }
-
 function renderPlayers(){
-
   const players = squads[currentTeam];
-
-  const searchValue = playerSearch.value
-    .trim()
-    .toLowerCase();
-
-  const filteredPlayers = players.filter(player=>
+  const searchValue = playerSearch.value.trim().toLowerCase();
+  const filteredPlayers = players.filter(player =>
     player.name.toLowerCase().includes(searchValue)
   );
-
   playersGrid.innerHTML = "";
-
   filteredPlayers.forEach(player=>{
     playersGrid.appendChild(createPlayerCard(player));
   });
-
   playerCount.textContent =
     `${filteredPlayers.length} of ${players.length} player profiles`;
-
   emptyState.style.display =
     filteredPlayers.length === 0 ? "block" : "none";
-
   playersGrid.style.display =
     filteredPlayers.length === 0 ? "none" : "grid";
 }
-
-/* =================================
-   SQUAD SWITCHING
-================================= */
-
+/* SQUAD SWITCHING */
 function switchSquad(team,updateURL=true){
-
   if(!squads[team]) return;
-
   currentTeam = team;
-
   squadTabs.forEach(tab=>{
-
     const active = tab.dataset.team === team;
-
     tab.classList.toggle("active",active);
     tab.setAttribute("aria-selected",String(active));
-
   });
-
   squadTitle.textContent =
     team === "u13" ? "Under-13 Squad" : "Under-15 Squad";
-
   playerSearch.value = "";
-
   renderPlayers();
-
   if(updateURL){
-
     const url = new URL(window.location.href);
     url.searchParams.set("team",team);
-
     history.replaceState({}, "", url);
-
   }
 }
-
 squadTabs.forEach(tab=>{
   tab.addEventListener("click",()=>{
     switchSquad(tab.dataset.team);
   });
 });
-
 playerSearch.addEventListener("input",renderPlayers);
-
-/* =================================
-   DIRECT SQUAD LINKS
-================================= */
-
+/* DIRECT SQUAD LINKS */
 const urlParams = new URLSearchParams(window.location.search);
 const requestedTeam = urlParams.get("team");
-
 if(requestedTeam === "u13" || requestedTeam === "u15"){
   switchSquad(requestedTeam,false);
 }else{
   switchSquad("u13",false);
 }
-
-/* =================================
-   MOBILE NAVIGATION
-================================= */
-
+/* MOBILE NAVIGATION */
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
-
 menuBtn.addEventListener("click",()=>{
-
   const isOpen = navLinks.classList.toggle("open");
-
   menuBtn.textContent = isOpen ? "×" : "☰";
-
   menuBtn.setAttribute("aria-expanded",String(isOpen));
-
 });
-
 navLinks.querySelectorAll("a").forEach(link=>{
-
   link.addEventListener("click",()=>{
-
     navLinks.classList.remove("open");
-
     menuBtn.textContent = "☰";
-
     menuBtn.setAttribute("aria-expanded","false");
-
   });
-
 });
-
-/* =================================
-   SCROLL REVEAL
-================================= */
-
+/* SCROLL REVEAL */
 const revealElements = document.querySelectorAll(".reveal");
-
 if("IntersectionObserver" in window){
-
   const observer = new IntersectionObserver((entries,obs)=>{
-
     entries.forEach(entry=>{
-
       if(entry.isIntersecting){
-
         entry.target.classList.add("visible");
         obs.unobserve(entry.target);
-
       }
-
     });
-
-  },{
-    threshold:0.12
-  });
-
+  },{threshold:0.12});
   revealElements.forEach(element=>observer.observe(element));
-
 }else{
-
   revealElements.forEach(element=>element.classList.add("visible"));
-
 }
-
-/* =================================
-   FOOTER YEAR
-================================= */
-
+/* FOOTER YEAR */
 document.getElementById("year").textContent =
   new Date().getFullYear();
-
 </script>
 
 </body>
